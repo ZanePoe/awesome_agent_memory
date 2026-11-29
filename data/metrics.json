@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-28T09:29:52+00:00",
+  "as_of": "2026-11-29T09:30:50+00:00",
   "window_days": [
     30,
     90
@@ -19,7 +19,7 @@
       "head_sha": "d739477aba3a5425d14e8a4a785cccd70ad9dedf",
       "last_commit_at": "2026-11-23T13:05:32Z",
       "commits_30d": 24,
-      "commits_90d": 121,
+      "commits_90d": 108,
       "pushed_at": "2026-11-23T13:11:19Z",
       "updated_at": "2026-11-28T08:15:54Z",
       "latest_release": {
@@ -27,31 +27,31 @@
         "publishedAt": "2026-11-23T13:16:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "omdsh-dev/dsh-mnemon": {
       "canonical_repo": "omdsh-dev/dsh-mnemon",
       "url": "https://github.com/omdsh-dev/dsh-mnemon",
-      "stars": 1152,
-      "forks": 83,
+      "stars": 1158,
+      "forks": 84,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "4e24b3f18bcec1172b6c932dc91681bd74b45f58",
-      "last_commit_at": "2026-11-26T18:20:30Z",
-      "commits_30d": 446,
-      "commits_90d": 1660,
-      "pushed_at": "2026-11-26T18:39:14Z",
-      "updated_at": "2026-11-28T07:30:17Z",
+      "head_sha": "88576d4ac2bbf8276df20932576b7442f08ffef7",
+      "last_commit_at": "2026-11-29T02:09:40Z",
+      "commits_30d": 445,
+      "commits_90d": 1627,
+      "pushed_at": "2026-11-29T02:09:40Z",
+      "updated_at": "2026-11-29T08:01:17Z",
       "latest_release": {
         "tagName": "v0.5.56",
         "publishedAt": "2026-11-26T18:39:14Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "beizhangnina/EverMemOS_bz": {
@@ -71,14 +71,14 @@
       "pushed_at": "2025-11-28T02:30:03Z",
       "updated_at": "2026-07-14T15:09:30Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "volcengine/OpenViking": {
       "canonical_repo": "volcengine/OpenViking",
       "url": "https://github.com/volcengine/OpenViking",
-      "stars": 42960,
-      "forks": 3587,
+      "stars": 42995,
+      "forks": 3589,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -86,23 +86,23 @@
       "default_branch": "main",
       "head_sha": "1e21e5396eeef334c29b5c31035a93668b84f8df",
       "last_commit_at": "2026-11-28T06:20:21Z",
-      "commits_30d": 621,
-      "commits_90d": 1484,
-      "pushed_at": "2026-11-28T06:20:21Z",
-      "updated_at": "2026-11-28T09:25:03Z",
+      "commits_30d": 599,
+      "commits_90d": 1472,
+      "pushed_at": "2026-11-29T09:29:58Z",
+      "updated_at": "2026-11-29T09:12:57Z",
       "latest_release": {
         "tagName": "openviking-superagent@0.5.6-preview",
         "publishedAt": "2026-11-25T05:57:03Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "vectorize-io/hindsight": {
       "canonical_repo": "vectorize-io/hindsight",
       "url": "https://github.com/vectorize-io/hindsight",
-      "stars": 63910,
-      "forks": 7416,
+      "stars": 64080,
+      "forks": 7418,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -110,23 +110,23 @@
       "default_branch": "main",
       "head_sha": "c828c7e41527d0c4916cac0ba2b56334fed4a79d",
       "last_commit_at": "2026-11-27T17:40:16Z",
-      "commits_30d": 411,
-      "commits_90d": 1685,
-      "pushed_at": "2026-11-27T18:36:01Z",
-      "updated_at": "2026-11-28T09:13:35Z",
+      "commits_30d": 392,
+      "commits_90d": 1671,
+      "pushed_at": "2026-11-28T16:22:52Z",
+      "updated_at": "2026-11-29T09:14:36Z",
       "latest_release": {
         "tagName": "v1.3.0",
         "publishedAt": "2026-11-24T14:20:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "plastic-labs/honcho": {
       "canonical_repo": "plastic-labs/honcho",
       "url": "https://github.com/plastic-labs/honcho",
-      "stars": 8319,
-      "forks": 1011,
+      "stars": 8326,
+      "forks": 1010,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -134,23 +134,23 @@
       "default_branch": "main",
       "head_sha": "1747caf8a388a8efde8fecee9056fc5dc28c473d",
       "last_commit_at": "2026-11-25T20:23:56Z",
-      "commits_30d": 125,
+      "commits_30d": 112,
       "commits_90d": 317,
       "pushed_at": "2026-11-25T20:23:57Z",
-      "updated_at": "2026-11-28T06:43:05Z",
+      "updated_at": "2026-11-29T04:24:19Z",
       "latest_release": {
         "tagName": "v3.6.2",
         "publishedAt": "2026-11-23T15:44:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mem0ai/mem0": {
       "canonical_repo": "mem0ai/mem0",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 69572,
-      "forks": 8289,
+      "stars": 69612,
+      "forks": 8296,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -161,20 +161,20 @@
       "commits_30d": 11,
       "commits_90d": 69,
       "pushed_at": "2026-11-27T15:43:44Z",
-      "updated_at": "2026-11-28T08:39:44Z",
+      "updated_at": "2026-11-29T09:29:31Z",
       "latest_release": {
         "tagName": "ts-v3.3.1",
         "publishedAt": "2026-09-25T17:36:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MemTensor/MemOS": {
       "canonical_repo": "MemTensor/MemOS",
       "url": "https://github.com/MemTensor/MemOS",
-      "stars": 12527,
-      "forks": 1134,
+      "stars": 12532,
+      "forks": 1137,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -182,16 +182,16 @@
       "default_branch": "main",
       "head_sha": "3a16e5fe3048a209f722806f4123fa2e533588fd",
       "last_commit_at": "2026-11-09T12:30:50Z",
-      "commits_30d": 10,
-      "commits_90d": 103,
+      "commits_30d": 6,
+      "commits_90d": 100,
       "pushed_at": "2026-11-27T07:50:40Z",
-      "updated_at": "2026-11-27T20:58:49Z",
+      "updated_at": "2026-11-29T09:29:00Z",
       "latest_release": {
         "tagName": "v2.0.36",
         "publishedAt": "2026-11-09T12:35:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MemMachine/MemMachine": {
@@ -215,13 +215,13 @@
         "publishedAt": "2026-10-08T00:27:14Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "memodb-io/memobase": {
       "canonical_repo": "memodb-io/memobase",
       "url": "https://github.com/memodb-io/memobase",
-      "stars": 2968,
+      "stars": 2967,
       "forks": 237,
       "archived": false,
       "disabled": false,
@@ -233,9 +233,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-01-11T03:51:40Z",
-      "updated_at": "2026-11-26T08:49:59Z",
+      "updated_at": "2026-11-29T04:32:49Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mem9-ai/mem9": {
@@ -255,7 +255,7 @@
       "pushed_at": "2026-11-04T08:25:06Z",
       "updated_at": "2026-11-26T13:02:48Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "agent-memory-lab/agent-memory": {
@@ -270,16 +270,16 @@
       "default_branch": "main",
       "head_sha": "2e9abd7a6dcf87e72f072058cf376cbb1afcc675",
       "last_commit_at": "2026-11-14T10:41:31Z",
-      "commits_30d": 30,
+      "commits_30d": 24,
       "commits_90d": 261,
-      "pushed_at": "2026-11-25T00:20:52Z",
+      "pushed_at": "2026-11-29T06:45:10Z",
       "updated_at": "2026-11-10T01:48:06Z",
       "latest_release": {
         "tagName": "v0.1.2",
         "publishedAt": "2026-10-31T09:10:57Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Jahvis/memanto-ai-memory": {
@@ -299,7 +299,7 @@
       "pushed_at": "2026-06-05T17:36:02Z",
       "updated_at": "2026-06-05T18:50:33Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ivanzwb/agent-memory": {
@@ -323,31 +323,31 @@
         "publishedAt": "2026-04-08T08:53:01Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "rohitg00/agentmemory": {
       "canonical_repo": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "stars": 30645,
-      "forks": 2731,
+      "stars": 30666,
+      "forks": 2733,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "d2913a0b1e22ebd6128da01854334f471bcb83cf",
-      "last_commit_at": "2026-11-27T17:32:06Z",
-      "commits_30d": 116,
-      "commits_90d": 236,
-      "pushed_at": "2026-11-27T17:32:09Z",
-      "updated_at": "2026-11-28T09:01:08Z",
+      "head_sha": "edc8b497cbe5ff33bb6d411af77f0ee90d243751",
+      "last_commit_at": "2026-11-28T19:58:40Z",
+      "commits_30d": 188,
+      "commits_90d": 309,
+      "pushed_at": "2026-11-28T20:16:19Z",
+      "updated_at": "2026-11-29T08:37:08Z",
       "latest_release": {
-        "tagName": "v0.9.33",
-        "publishedAt": "2026-11-09T12:21:23Z",
+        "tagName": "v0.9.34",
+        "publishedAt": "2026-11-28T20:17:29Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "HBarefoot/engram": {
@@ -371,7 +371,7 @@
         "publishedAt": "2026-07-06T15:12:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "TAIPANBOX/engram": {
@@ -388,44 +388,44 @@
       "last_commit_at": "2026-11-27T12:29:27Z",
       "commits_30d": 10,
       "commits_90d": 34,
-      "pushed_at": "2026-11-27T12:29:27Z",
+      "pushed_at": "2026-11-29T03:33:12Z",
       "updated_at": "2026-11-27T09:12:51Z",
       "latest_release": {
         "tagName": "v3.1.0",
         "publishedAt": "2026-11-04T21:12:37Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "openJiuwen-ai/agent-memory": {
       "canonical_repo": "openJiuwen-ai/agent-memory",
       "url": "https://github.com/openJiuwen-ai/agent-memory",
       "stars": 134,
-      "forks": 33,
+      "forks": 34,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "mem2.0",
-      "head_sha": "611d3126a787129236e286c9d1160d6b73348edc",
-      "last_commit_at": "2026-11-28T06:08:57Z",
-      "commits_30d": 92,
-      "commits_90d": 179,
-      "pushed_at": "2026-11-28T06:09:15Z",
+      "head_sha": "8140673df39a4d982eb9a1858535c6248585813a",
+      "last_commit_at": "2026-11-28T09:41:55Z",
+      "commits_30d": 93,
+      "commits_90d": 176,
+      "pushed_at": "2026-11-28T09:42:09Z",
       "updated_at": "2026-11-28T08:59:02Z",
       "latest_release": {
         "tagName": "v0.2.1",
         "publishedAt": "2026-11-13T10:00:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Tencent-Hunyuan/Hy-Memory": {
       "canonical_repo": "Tencent-Hunyuan/Hy-Memory",
       "url": "https://github.com/Tencent-Hunyuan/Hy-Memory",
-      "stars": 1944,
+      "stars": 1949,
       "forks": 166,
       "archived": false,
       "disabled": false,
@@ -434,23 +434,23 @@
       "default_branch": "main",
       "head_sha": "d8138b501a755f662a024f7e8eb879613eabf1d3",
       "last_commit_at": "2026-11-18T15:54:43Z",
-      "commits_30d": 383,
+      "commits_30d": 382,
       "commits_90d": 604,
       "pushed_at": "2026-11-21T06:27:53Z",
-      "updated_at": "2026-11-28T07:16:08Z",
+      "updated_at": "2026-11-29T07:39:23Z",
       "latest_release": {
         "tagName": "v1.0.8",
         "publishedAt": "2026-11-21T07:54:20Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "TencentCloud/TencentDB-Agent-Memory": {
       "canonical_repo": "TencentCloud/TencentDB-Agent-Memory",
       "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31244,
-      "forks": 3063,
+      "stars": 31252,
+      "forks": 3066,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -459,15 +459,15 @@
       "head_sha": "3eb5b04fcf6a19d9690467cbce0dbd515b239040",
       "last_commit_at": "2026-11-24T12:40:11Z",
       "commits_30d": 9,
-      "commits_90d": 60,
-      "pushed_at": "2026-11-28T02:10:59Z",
-      "updated_at": "2026-11-28T09:07:46Z",
+      "commits_90d": 59,
+      "pushed_at": "2026-11-29T02:12:09Z",
+      "updated_at": "2026-11-29T09:07:20Z",
       "latest_release": {
         "tagName": "v2.0.4",
         "publishedAt": "2026-11-19T12:16:09Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "tawanorg/OpenMemory": {
@@ -487,7 +487,7 @@
       "pushed_at": "2025-10-26T14:17:39Z",
       "updated_at": "2026-10-10T14:15:56Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "hellangleZ/Agent-MemoryForge": {
@@ -507,7 +507,7 @@
       "pushed_at": "2026-09-29T01:14:56Z",
       "updated_at": "2026-10-24T08:39:57Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "joshuaswarren/remnic": {
@@ -520,49 +520,49 @@
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "fe3c12d2694f206d9c4706ea2d245235593f0a94",
-      "last_commit_at": "2026-11-27T19:52:50Z",
-      "commits_30d": 502,
-      "commits_90d": 740,
-      "pushed_at": "2026-11-27T21:22:11Z",
+      "head_sha": "7acf957d1b3ff44a9c4eacc7256049d7f7e8bf47",
+      "last_commit_at": "2026-11-28T22:31:19Z",
+      "commits_30d": 494,
+      "commits_90d": 742,
+      "pushed_at": "2026-11-28T22:33:30Z",
       "updated_at": "2026-11-20T03:26:29Z",
       "latest_release": {
         "tagName": "v10.0.107",
         "publishedAt": "2026-11-14T11:05:37Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "supermemoryai/supermemory": {
       "canonical_repo": "supermemoryai/supermemory",
       "url": "https://github.com/supermemoryai/supermemory",
-      "stars": 31884,
-      "forks": 2787,
+      "stars": 31886,
+      "forks": 2788,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "f34803830f8f520498ec3d20ae817c9f90d9412f",
-      "last_commit_at": "2026-11-28T00:12:51Z",
+      "head_sha": "0c86457d2440947205a0169043376fa96c84d263",
+      "last_commit_at": "2026-11-29T00:41:15Z",
       "commits_30d": 26,
-      "commits_90d": 130,
-      "pushed_at": "2026-11-28T02:00:38Z",
-      "updated_at": "2026-11-28T08:21:32Z",
+      "commits_90d": 131,
+      "pushed_at": "2026-11-29T00:41:16Z",
+      "updated_at": "2026-11-29T08:27:10Z",
       "latest_release": {
         "tagName": "server-v0.0.9",
         "publishedAt": "2026-10-12T18:59:36Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MemoriLabs/Memori": {
       "canonical_repo": "MemoriLabs/Memori",
       "url": "https://github.com/MemoriLabs/Memori",
-      "stars": 17631,
-      "forks": 4018,
+      "stars": 17674,
+      "forks": 4047,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -573,19 +573,19 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-10-03T01:33:14Z",
-      "updated_at": "2026-11-28T09:13:45Z",
+      "updated_at": "2026-11-29T09:22:31Z",
       "latest_release": {
         "tagName": "v3.3.6",
         "publishedAt": "2026-05-28T01:01:26Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "CaviraOSS/LongMemory": {
       "canonical_repo": "CaviraOSS/LongMemory",
       "url": "https://github.com/CaviraOSS/LongMemory",
-      "stars": 4596,
+      "stars": 4598,
       "forks": 514,
       "archived": false,
       "disabled": false,
@@ -595,22 +595,22 @@
       "head_sha": "9d1deee08df6f0e519aeb014390ab1429d11eebf",
       "last_commit_at": "2026-11-26T16:03:41Z",
       "commits_30d": 6,
-      "commits_90d": 19,
-      "pushed_at": "2026-11-26T16:03:45Z",
-      "updated_at": "2026-11-28T08:54:10Z",
+      "commits_90d": 18,
+      "pushed_at": "2026-11-28T10:13:34Z",
+      "updated_at": "2026-11-29T00:06:30Z",
       "latest_release": {
-        "tagName": "v1.3.0",
-        "publishedAt": "2025-12-20T16:45:32Z",
+        "tagName": "v2.0.1",
+        "publishedAt": "2026-11-28T10:13:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "memvid/memvid": {
       "canonical_repo": "memvid/memvid",
       "url": "https://github.com/memvid/memvid",
-      "stars": 17437,
-      "forks": 1461,
+      "stars": 17439,
+      "forks": 1462,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -621,20 +621,20 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-14T14:39:07Z",
-      "updated_at": "2026-11-28T04:05:45Z",
+      "updated_at": "2026-11-29T04:45:42Z",
       "latest_release": {
         "tagName": "v2.0.140",
         "publishedAt": "2026-05-27T19:15:32Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Mirix-AI/MIRIX": {
       "canonical_repo": "Mirix-AI/MIRIX",
       "url": "https://github.com/Mirix-AI/MIRIX",
       "stars": 3521,
-      "forks": 274,
+      "forks": 275,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -645,20 +645,20 @@
       "commits_30d": 18,
       "commits_90d": 23,
       "pushed_at": "2026-11-11T10:11:41Z",
-      "updated_at": "2026-11-28T02:18:23Z",
+      "updated_at": "2026-11-29T08:04:40Z",
       "latest_release": {
         "tagName": "v0.1.6",
         "publishedAt": "2025-12-25T18:44:14Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "tigerless-labs/agent-memory": {
       "canonical_repo": "tigerless-labs/agent-memory",
       "url": "https://github.com/tigerless-labs/agent-memory",
-      "stars": 3966,
-      "forks": 202,
+      "stars": 3969,
+      "forks": 204,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -666,18 +666,18 @@
       "default_branch": "main",
       "head_sha": "2648ba02d3c0364f9787f0e8fb49f69f47d2e3f7",
       "last_commit_at": "2026-11-12T08:13:45Z",
-      "commits_30d": 70,
+      "commits_30d": 57,
       "commits_90d": 381,
       "pushed_at": "2026-11-12T08:13:46Z",
-      "updated_at": "2026-11-28T09:10:50Z",
+      "updated_at": "2026-11-29T08:25:52Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zilliztech/memsearch": {
       "canonical_repo": "zilliztech/memsearch",
       "url": "https://github.com/zilliztech/memsearch",
-      "stars": 2958,
+      "stars": 2966,
       "forks": 298,
       "archived": false,
       "disabled": false,
@@ -687,21 +687,21 @@
       "head_sha": "9475691e75f8c166e7db032e335b2f748e48abcf",
       "last_commit_at": "2026-11-27T03:46:10Z",
       "commits_30d": 26,
-      "commits_90d": 68,
+      "commits_90d": 66,
       "pushed_at": "2026-11-27T03:46:27Z",
-      "updated_at": "2026-11-28T08:50:21Z",
+      "updated_at": "2026-11-29T06:26:41Z",
       "latest_release": {
         "tagName": "v0.4.26",
         "publishedAt": "2026-11-25T09:11:07Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "agentscope-ai/ReMe": {
       "canonical_repo": "agentscope-ai/ReMe",
       "url": "https://github.com/agentscope-ai/ReMe",
-      "stars": 3860,
+      "stars": 3865,
       "forks": 358,
       "archived": false,
       "disabled": false,
@@ -710,22 +710,22 @@
       "default_branch": "main",
       "head_sha": "e3d602cc9d24e69348d4f243bafa7159c79bfc0e",
       "last_commit_at": "2026-11-26T08:31:56Z",
-      "commits_30d": 63,
-      "commits_90d": 187,
+      "commits_30d": 60,
+      "commits_90d": 185,
       "pushed_at": "2026-11-26T08:31:56Z",
-      "updated_at": "2026-11-27T10:27:13Z",
+      "updated_at": "2026-11-29T08:52:07Z",
       "latest_release": {
         "tagName": "v0.4.2.3",
         "publishedAt": "2026-11-17T04:11:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "EverMind-AI/EverOS": {
       "canonical_repo": "EverMind-AI/EverOS",
       "url": "https://github.com/EverMind-AI/EverOS",
-      "stars": 14019,
+      "stars": 14022,
       "forks": 985,
       "archived": false,
       "disabled": false,
@@ -734,40 +734,40 @@
       "default_branch": "main",
       "head_sha": "d2b74780a443c6d7304ca9aa1bfdf36fdc6d7c9b",
       "last_commit_at": "2026-11-25T11:58:34Z",
-      "commits_30d": 67,
+      "commits_30d": 66,
       "commits_90d": 122,
-      "pushed_at": "2026-11-28T01:51:12Z",
-      "updated_at": "2026-11-28T09:05:38Z",
+      "pushed_at": "2026-11-29T08:40:47Z",
+      "updated_at": "2026-11-29T08:28:17Z",
       "latest_release": {
         "tagName": "v1.8.0",
         "publishedAt": "2026-11-25T12:43:25Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "basicmachines-co/basic-memory": {
       "canonical_repo": "basicmachines-co/basic-memory",
       "url": "https://github.com/basicmachines-co/basic-memory",
-      "stars": 4746,
-      "forks": 378,
+      "stars": 4757,
+      "forks": 379,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "default_branch": "main",
-      "head_sha": "ffac6ff75e023d6409c23a2ee6c9dfa6c9cad8d7",
-      "last_commit_at": "2026-11-27T09:41:34Z",
-      "commits_30d": 140,
-      "commits_90d": 791,
-      "pushed_at": "2026-11-27T09:41:37Z",
-      "updated_at": "2026-11-28T08:00:19Z",
+      "head_sha": "d318728cd716b0ab04c0d4a92f08a3edefe9a53c",
+      "last_commit_at": "2026-11-29T05:12:25Z",
+      "commits_30d": 122,
+      "commits_90d": 763,
+      "pushed_at": "2026-11-29T05:12:28Z",
+      "updated_at": "2026-11-29T09:05:17Z",
       "latest_release": {
         "tagName": "v1.0.0",
         "publishedAt": "2026-10-29T23:45:31Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "shiblon/engram": {
@@ -791,7 +791,7 @@
         "publishedAt": "2026-10-06T00:17:32Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "B12Labs/engram": {
@@ -811,13 +811,13 @@
       "pushed_at": "2026-04-15T05:46:44Z",
       "updated_at": "2026-09-26T06:58:24Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Gentleman-Programming/engram": {
       "canonical_repo": "Gentleman-Programming/engram",
       "url": "https://github.com/Gentleman-Programming/engram",
-      "stars": 8336,
+      "stars": 8344,
       "forks": 839,
       "archived": false,
       "disabled": false,
@@ -827,21 +827,21 @@
       "head_sha": "11521f4f3776db6d94dc17c11731bad35b71c7bc",
       "last_commit_at": "2026-11-24T07:36:55Z",
       "commits_30d": 185,
-      "commits_90d": 820,
+      "commits_90d": 817,
       "pushed_at": "2026-11-24T07:41:10Z",
-      "updated_at": "2026-11-28T00:25:48Z",
+      "updated_at": "2026-11-29T06:50:21Z",
       "latest_release": {
         "tagName": "v3.7.2",
         "publishedAt": "2026-11-14T00:26:08Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Sibyl-Labs/Sibyl-Memory": {
       "canonical_repo": "Sibyl-Labs/Sibyl-Memory",
       "url": "https://github.com/Sibyl-Labs/Sibyl-Memory",
-      "stars": 191,
+      "stars": 196,
       "forks": 20,
       "archived": false,
       "disabled": false,
@@ -851,15 +851,15 @@
       "head_sha": "eb84120ce78e3de9d10e6e2f2479ca8f2feb4fd0",
       "last_commit_at": "2026-11-19T22:35:55Z",
       "commits_30d": 10,
-      "commits_90d": 40,
+      "commits_90d": 35,
       "pushed_at": "2026-11-19T22:36:29Z",
-      "updated_at": "2026-11-25T08:28:18Z",
+      "updated_at": "2026-11-29T05:34:26Z",
       "latest_release": {
         "tagName": "release-2026-11-14",
         "publishedAt": "2026-11-15T03:56:50Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mcncarl/agent-memory-vault": {
@@ -875,18 +875,18 @@
       "head_sha": "194559d9ba19efe43974138601a8edfb1669eba2",
       "last_commit_at": "2026-10-04T11:03:47Z",
       "commits_30d": 0,
-      "commits_90d": 4,
+      "commits_90d": 2,
       "pushed_at": "2026-10-04T11:03:47Z",
       "updated_at": "2026-11-23T07:18:29Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "getzep/graphiti": {
       "canonical_repo": "getzep/graphiti",
       "url": "https://github.com/getzep/graphiti",
-      "stars": 33156,
-      "forks": 3421,
+      "stars": 33181,
+      "forks": 3423,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -897,37 +897,37 @@
       "commits_30d": 67,
       "commits_90d": 164,
       "pushed_at": "2026-11-27T13:54:13Z",
-      "updated_at": "2026-11-28T08:24:18Z",
+      "updated_at": "2026-11-29T08:52:14Z",
       "latest_release": {
         "tagName": "mcp-v1.1.5",
         "publishedAt": "2026-11-24T17:09:14Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "topoteretes/cognee": {
       "canonical_repo": "topoteretes/cognee",
       "url": "https://github.com/topoteretes/cognee",
-      "stars": 33682,
-      "forks": 3571,
+      "stars": 33703,
+      "forks": 3572,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "dbc515bdcde72691c1880978407ac1e5829bbc25",
-      "last_commit_at": "2026-11-27T15:10:07Z",
-      "commits_30d": 959,
-      "commits_90d": 3067,
-      "pushed_at": "2026-11-28T02:02:08Z",
-      "updated_at": "2026-11-28T08:50:49Z",
+      "head_sha": "f63e43e4bc7df671ed3ca32a3dc4cdec616fb805",
+      "last_commit_at": "2026-11-28T20:56:50Z",
+      "commits_30d": 859,
+      "commits_90d": 3061,
+      "pushed_at": "2026-11-29T07:19:59Z",
+      "updated_at": "2026-11-29T08:31:31Z",
       "latest_release": {
         "tagName": "v1.6.11",
         "publishedAt": "2026-11-26T17:05:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "neo4j-labs/agent-memory": {
@@ -951,31 +951,31 @@
         "publishedAt": "2026-10-07T20:40:42Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "liliang-cn/cortexdb": {
       "canonical_repo": "liliang-cn/cortexdb",
       "url": "https://github.com/liliang-cn/cortexdb",
-      "stars": 533,
+      "stars": 534,
       "forks": 37,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "8b46456cf251ca5b9ed64e6c65861ed33a51b97b",
-      "last_commit_at": "2026-11-27T08:59:33Z",
-      "commits_30d": 150,
-      "commits_90d": 588,
-      "pushed_at": "2026-11-27T08:59:44Z",
-      "updated_at": "2026-11-27T19:29:07Z",
+      "head_sha": "bae82fc82ba25a6f097e4c19846a88d45dbd9e0b",
+      "last_commit_at": "2026-11-29T09:00:54Z",
+      "commits_30d": 153,
+      "commits_90d": 591,
+      "pushed_at": "2026-11-29T09:06:04Z",
+      "updated_at": "2026-11-29T01:33:04Z",
       "latest_release": {
-        "tagName": "v2.175.0",
-        "publishedAt": "2026-11-27T09:25:28Z",
+        "tagName": "v2.176.0",
+        "publishedAt": "2026-11-29T02:59:31Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "memory-graph/memory-graph": {
@@ -999,13 +999,13 @@
         "publishedAt": "2026-08-27T22:53:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "JordyZomer/lemmalog": {
       "canonical_repo": "JordyZomer/lemmalog",
       "url": "https://github.com/JordyZomer/lemmalog",
-      "stars": 352,
+      "stars": 353,
       "forks": 30,
       "archived": false,
       "disabled": false,
@@ -1015,11 +1015,11 @@
       "head_sha": "9cc2cf1bc050ddd67cc1c6b644953377b0b9ef9d",
       "last_commit_at": "2026-10-01T07:52:34Z",
       "commits_30d": 0,
-      "commits_90d": 28,
+      "commits_90d": 25,
       "pushed_at": "2026-10-01T07:52:35Z",
-      "updated_at": "2026-11-19T11:14:39Z",
+      "updated_at": "2026-11-28T13:38:23Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zhangfengcdt/memoir": {
@@ -1043,14 +1043,14 @@
         "publishedAt": "2026-10-14T07:01:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "thedotmack/claude-mem": {
       "canonical_repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 120290,
-      "forks": 10467,
+      "stars": 120521,
+      "forks": 10483,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1058,46 +1058,46 @@
       "default_branch": "main",
       "head_sha": "ad682a38da4cdbd2076451f595adc7db512a626c",
       "last_commit_at": "2026-11-26T21:26:53Z",
-      "commits_30d": 1301,
-      "commits_90d": 2574,
-      "pushed_at": "2026-11-28T07:47:12Z",
-      "updated_at": "2026-11-28T09:20:00Z",
+      "commits_30d": 1269,
+      "commits_90d": 2570,
+      "pushed_at": "2026-11-29T07:20:39Z",
+      "updated_at": "2026-11-29T09:20:17Z",
       "latest_release": {
         "tagName": "v17.0.2",
         "publishedAt": "2026-11-26T20:45:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "doobidoo/mcp-memory-service": {
       "canonical_repo": "doobidoo/mcp-memory-service",
       "url": "https://github.com/doobidoo/mcp-memory-service",
-      "stars": 2164,
-      "forks": 437,
+      "stars": 2167,
+      "forks": 436,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "6847d59368b57fece75b5a3f8cbe58332e4e619a",
-      "last_commit_at": "2026-11-27T13:09:17Z",
-      "commits_30d": 285,
-      "commits_90d": 724,
-      "pushed_at": "2026-11-27T13:09:18Z",
-      "updated_at": "2026-11-28T09:12:51Z",
+      "head_sha": "d9224ccc09207d6975aa8197b185bf178c244fef",
+      "last_commit_at": "2026-11-29T09:23:21Z",
+      "commits_30d": 282,
+      "commits_90d": 727,
+      "pushed_at": "2026-11-29T09:23:25Z",
+      "updated_at": "2026-11-29T03:42:59Z",
       "latest_release": {
         "tagName": "v13.1.0",
         "publishedAt": "2026-11-27T10:35:17Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "riponcm/projectmem": {
       "canonical_repo": "riponcm/projectmem",
       "url": "https://github.com/riponcm/projectmem",
-      "stars": 886,
+      "stars": 885,
       "forks": 55,
       "archived": false,
       "disabled": false,
@@ -1109,13 +1109,13 @@
       "commits_30d": 37,
       "commits_90d": 135,
       "pushed_at": "2026-11-28T08:12:13Z",
-      "updated_at": "2026-11-25T09:44:51Z",
+      "updated_at": "2026-11-28T17:38:22Z",
       "latest_release": {
         "tagName": "v0.3.7",
         "publishedAt": "2026-11-28T05:09:49Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "coleam00/mcp-mem0": {
@@ -1135,14 +1135,14 @@
       "pushed_at": "2025-04-13T01:17:14Z",
       "updated_at": "2026-11-20T05:27:13Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AVIDS2/memorix": {
       "canonical_repo": "AVIDS2/memorix",
       "url": "https://github.com/AVIDS2/memorix",
-      "stars": 954,
-      "forks": 80,
+      "stars": 957,
+      "forks": 81,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1153,43 +1153,43 @@
       "commits_30d": 56,
       "commits_90d": 178,
       "pushed_at": "2026-11-27T14:43:36Z",
-      "updated_at": "2026-11-27T14:43:31Z",
+      "updated_at": "2026-11-29T08:30:10Z",
       "latest_release": {
         "tagName": "v1.10.5",
         "publishedAt": "2026-11-27T14:43:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "okf-memory/okf-agent-memory": {
       "canonical_repo": "okf-memory/okf-agent-memory",
       "url": "https://github.com/okf-memory/okf-agent-memory",
-      "stars": 878,
+      "stars": 879,
       "forks": 70,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "develop",
-      "head_sha": "74e5863fee02caac5ee1476f97efaa0e8bdf3764",
-      "last_commit_at": "2026-11-21T11:18:05Z",
-      "commits_30d": 12,
-      "commits_90d": 247,
-      "pushed_at": "2026-11-21T11:25:25Z",
-      "updated_at": "2026-11-28T06:14:45Z",
+      "head_sha": "3e9d4c8e10683accd9bc76ed9087977133e680ad",
+      "last_commit_at": "2026-11-29T09:08:13Z",
+      "commits_30d": 14,
+      "commits_90d": 251,
+      "pushed_at": "2026-11-29T09:09:08Z",
+      "updated_at": "2026-11-29T08:21:37Z",
       "latest_release": {
-        "tagName": "v0.9.0",
-        "publishedAt": "2026-11-21T11:26:55Z",
+        "tagName": "v0.9.1",
+        "publishedAt": "2026-11-29T09:10:54Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "0xK3vin/MegaMemory": {
       "canonical_repo": "0xK3vin/MegaMemory",
       "url": "https://github.com/0xK3vin/MegaMemory",
-      "stars": 738,
+      "stars": 739,
       "forks": 75,
       "archived": false,
       "disabled": false,
@@ -1201,13 +1201,13 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-05-03T00:22:07Z",
-      "updated_at": "2026-11-28T04:06:05Z",
+      "updated_at": "2026-11-29T08:01:05Z",
       "latest_release": {
         "tagName": "v1.6.2",
         "publishedAt": "2026-05-03T00:22:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "plastic-labs/codex-honcho": {
@@ -1227,7 +1227,7 @@
       "pushed_at": "2026-09-01T20:15:41Z",
       "updated_at": "2026-10-28T20:36:46Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "memodb-io/Acontext": {
@@ -1251,14 +1251,14 @@
         "publishedAt": "2026-04-08T11:27:27Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "langchain-ai/langmem": {
       "canonical_repo": "langchain-ai/langmem",
       "url": "https://github.com/langchain-ai/langmem",
-      "stars": 1793,
-      "forks": 209,
+      "stars": 1794,
+      "forks": 211,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1269,9 +1269,9 @@
       "commits_30d": 5,
       "commits_90d": 13,
       "pushed_at": "2026-11-16T08:58:28Z",
-      "updated_at": "2026-11-27T12:14:47Z",
+      "updated_at": "2026-11-28T20:16:46Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "alibaizhanov/mengram": {
@@ -1287,7 +1287,7 @@
       "head_sha": "691ab00107ca326a18e53ea078c4c53e6600c956",
       "last_commit_at": "2026-11-09T13:52:49Z",
       "commits_30d": 2,
-      "commits_90d": 83,
+      "commits_90d": 82,
       "pushed_at": "2026-11-09T13:52:49Z",
       "updated_at": "2026-11-17T23:31:11Z",
       "latest_release": {
@@ -1295,14 +1295,14 @@
         "publishedAt": "2026-10-26T09:03:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "NevaMind-AI/memU": {
       "canonical_repo": "NevaMind-AI/memU",
       "url": "https://github.com/NevaMind-AI/memU",
-      "stars": 14648,
-      "forks": 1107,
+      "stars": 14649,
+      "forks": 1106,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -1310,16 +1310,16 @@
       "default_branch": "main",
       "head_sha": "fb531c3d501652ff5e6987ffc35f08f6822f0c01",
       "last_commit_at": "2026-11-27T02:54:10Z",
-      "commits_30d": 37,
-      "commits_90d": 65,
+      "commits_30d": 36,
+      "commits_90d": 61,
       "pushed_at": "2026-11-27T02:55:22Z",
-      "updated_at": "2026-11-28T08:10:08Z",
+      "updated_at": "2026-11-29T04:33:46Z",
       "latest_release": {
         "tagName": "v2.0.0-beta.0",
         "publishedAt": "2026-07-23T04:16:09Z",
         "isPrerelease": true
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "vincents-ai/engram": {
@@ -1334,7 +1334,7 @@
       "default_branch": "main",
       "head_sha": "1299385097f934b2de4c9622eef5c6c607dbd198",
       "last_commit_at": "2026-11-17T17:37:15Z",
-      "commits_30d": 7,
+      "commits_30d": 5,
       "commits_90d": 9,
       "pushed_at": "2026-11-17T17:37:19Z",
       "updated_at": "2026-11-16T21:49:05Z",
@@ -1343,7 +1343,7 @@
         "publishedAt": "2026-04-08T01:50:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Sherlockwz/T-Mem": {
@@ -1363,7 +1363,7 @@
       "pushed_at": "2026-09-09T04:17:52Z",
       "updated_at": "2026-11-27T13:01:10Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Celina-love-sweet/MemForest": {
@@ -1383,7 +1383,7 @@
       "pushed_at": "2026-09-17T11:33:27Z",
       "updated_at": "2026-11-28T08:05:01Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Concyclics/MemForest": {
@@ -1403,7 +1403,7 @@
       "pushed_at": "2026-11-22T13:53:08Z",
       "updated_at": "2026-11-14T04:53:25Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "JordanMcCann/agentmemory": {
@@ -1423,13 +1423,13 @@
       "pushed_at": "2026-03-26T19:58:48Z",
       "updated_at": "2026-10-05T13:16:27Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "aiming-lab/SimpleMem": {
       "canonical_repo": "aiming-lab/SimpleMem",
       "url": "https://github.com/aiming-lab/SimpleMem",
-      "stars": 3883,
+      "stars": 3884,
       "forks": 417,
       "archived": false,
       "disabled": false,
@@ -1441,19 +1441,19 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-24T07:40:38Z",
-      "updated_at": "2026-11-27T20:37:08Z",
+      "updated_at": "2026-11-29T04:24:24Z",
       "latest_release": {
         "tagName": "v0.3.0",
         "publishedAt": "2026-05-21T16:02:50Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "BAI-LAB/MemoryOS": {
       "canonical_repo": "BAI-LAB/MemoryOS",
       "url": "https://github.com/BAI-LAB/MemoryOS",
-      "stars": 1630,
+      "stars": 1629,
       "forks": 175,
       "archived": false,
       "disabled": false,
@@ -1465,19 +1465,19 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-07-07T12:32:18Z",
-      "updated_at": "2026-11-27T13:06:32Z",
+      "updated_at": "2026-11-29T04:33:33Z",
       "latest_release": {
         "tagName": "V1.2",
         "publishedAt": "2025-07-18T07:21:44Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "agiresearch/A-mem": {
       "canonical_repo": "agiresearch/A-mem",
       "url": "https://github.com/agiresearch/A-mem",
-      "stars": 1220,
+      "stars": 1219,
       "forks": 125,
       "archived": false,
       "disabled": false,
@@ -1489,9 +1489,9 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2025-12-12T21:15:29Z",
-      "updated_at": "2026-11-27T20:35:54Z",
+      "updated_at": "2026-11-29T04:33:14Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "zhongwanjun/MemoryBank-SiliconFriend": {
@@ -1515,7 +1515,7 @@
         "publishedAt": "2023-05-21T06:22:11Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nuster1128/MemEngine": {
@@ -1535,13 +1535,13 @@
       "pushed_at": "2025-05-13T01:16:42Z",
       "updated_at": "2026-11-25T02:06:34Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ViktorAxelsen/MemSkill": {
       "canonical_repo": "ViktorAxelsen/MemSkill",
       "url": "https://github.com/ViktorAxelsen/MemSkill",
-      "stars": 609,
+      "stars": 610,
       "forks": 39,
       "archived": false,
       "disabled": false,
@@ -1553,15 +1553,15 @@
       "commits_30d": 0,
       "commits_90d": 3,
       "pushed_at": "2026-10-01T15:00:15Z",
-      "updated_at": "2026-11-26T07:43:56Z",
+      "updated_at": "2026-11-28T16:12:36Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "MemTensor/MemT-1.0": {
       "canonical_repo": "MemTensor/MemT-1.0",
       "url": "https://github.com/MemTensor/MemT-1.0",
-      "stars": 618,
+      "stars": 631,
       "forks": 47,
       "archived": false,
       "disabled": false,
@@ -1570,12 +1570,12 @@
       "default_branch": "main",
       "head_sha": "4b08b5d54072b80221f22c912a0d560e02847295",
       "last_commit_at": "2026-11-20T09:36:15Z",
-      "commits_30d": 5,
+      "commits_30d": 4,
       "commits_90d": 7,
       "pushed_at": "2026-11-20T09:36:17Z",
-      "updated_at": "2026-11-28T02:12:27Z",
+      "updated_at": "2026-11-29T07:00:52Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "HUST-AI-HYZ/MemoryAgentBench": {
@@ -1595,7 +1595,7 @@
       "pushed_at": "2026-09-25T06:11:34Z",
       "updated_at": "2026-11-26T11:37:37Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "RonsenbergVI/agent-memory-benchmarks": {
@@ -1619,7 +1619,7 @@
         "publishedAt": "2026-11-06T17:13:59Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "thomasfevre/agent-memory-bench": {
@@ -1639,13 +1639,13 @@
       "pushed_at": "2026-10-17T19:13:11Z",
       "updated_at": "2026-07-30T21:39:33Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "H20Zhang/Agent-Memory-Radar": {
       "canonical_repo": "H20Zhang/Agent-Memory-Radar",
       "url": "https://github.com/H20Zhang/Agent-Memory-Radar",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "archived": false,
       "disabled": false,
@@ -1655,17 +1655,17 @@
       "head_sha": "47379f841c844cf97d2cfe4a6156431c8ee572a3",
       "last_commit_at": "2026-09-11T00:43:37Z",
       "commits_30d": 0,
-      "commits_90d": 6,
+      "commits_90d": 5,
       "pushed_at": "2026-09-11T00:44:43Z",
-      "updated_at": "2026-11-09T05:58:10Z",
+      "updated_at": "2026-11-28T13:38:38Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AML-memory/agent-memory-leaderboard": {
       "canonical_repo": "AML-memory/agent-memory-leaderboard",
       "url": "https://github.com/AML-memory/agent-memory-leaderboard",
-      "stars": 1311,
+      "stars": 1330,
       "forks": 88,
       "archived": false,
       "disabled": false,
@@ -1677,16 +1677,16 @@
       "commits_30d": 4,
       "commits_90d": 4,
       "pushed_at": "2026-11-27T09:53:17Z",
-      "updated_at": "2026-11-28T09:29:27Z",
+      "updated_at": "2026-11-29T09:28:02Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "tobi/qmd": {
       "canonical_repo": "tobi/qmd",
       "url": "https://github.com/tobi/qmd",
-      "stars": 31676,
-      "forks": 1994,
+      "stars": 31709,
+      "forks": 1996,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1697,20 +1697,20 @@
       "commits_30d": 27,
       "commits_90d": 130,
       "pushed_at": "2026-11-20T21:34:04Z",
-      "updated_at": "2026-11-28T09:12:56Z",
+      "updated_at": "2026-11-29T08:35:01Z",
       "latest_release": {
         "tagName": "v2.9.0",
         "publishedAt": "2026-11-18T03:48:03Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "modelcontextprotocol/servers": {
       "canonical_repo": "modelcontextprotocol/servers",
       "url": "https://github.com/modelcontextprotocol/servers",
-      "stars": 92309,
-      "forks": 11999,
+      "stars": 92336,
+      "forks": 12004,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -1719,15 +1719,15 @@
       "head_sha": "b502fd9fc711de7285977396db3b8a732d1c9f64",
       "last_commit_at": "2026-11-27T09:38:51Z",
       "commits_30d": 304,
-      "commits_90d": 1221,
+      "commits_90d": 1219,
       "pushed_at": "2026-11-27T10:34:05Z",
-      "updated_at": "2026-11-28T08:40:28Z",
+      "updated_at": "2026-11-29T09:21:16Z",
       "latest_release": {
         "tagName": "v2.6.0",
         "publishedAt": "2026-11-27T09:51:35Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "volcengine/MineContext": {
@@ -1745,20 +1745,20 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-05-07T13:23:05Z",
-      "updated_at": "2026-11-25T23:55:01Z",
+      "updated_at": "2026-11-28T23:35:33Z",
       "latest_release": {
         "tagName": "v0.1.8",
         "publishedAt": "2026-01-28T09:51:23Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "letta-ai/letta": {
       "canonical_repo": "letta-ai/letta",
       "url": "https://github.com/letta-ai/letta",
-      "stars": 25572,
-      "forks": 2696,
+      "stars": 25579,
+      "forks": 2697,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1769,33 +1769,33 @@
       "commits_30d": 0,
       "commits_90d": 4,
       "pushed_at": "2026-10-18T22:28:04Z",
-      "updated_at": "2026-11-28T05:50:51Z",
+      "updated_at": "2026-11-29T08:01:41Z",
       "latest_release": {
         "tagName": "0.16.8",
         "publishedAt": "2026-05-14T17:14:24Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mnemoverse/awesome-agent-memory": {
       "canonical_repo": "mnemoverse/awesome-agent-memory",
       "url": "https://github.com/mnemoverse/awesome-agent-memory",
       "stars": 68,
-      "forks": 87,
+      "forks": 90,
       "archived": false,
       "disabled": false,
       "license_spdx": "CC0-1.0",
       "license_name": "Creative Commons Zero v1.0 Universal",
       "default_branch": "main",
-      "head_sha": "0d1c4cfa95f7024e9462d8a47564cc8032832905",
-      "last_commit_at": "2026-11-27T17:36:05Z",
+      "head_sha": "a728c3dfffda88c5ee3d7ac2146f5cd57a406fa3",
+      "last_commit_at": "2026-11-28T12:38:54Z",
       "commits_30d": 45,
-      "commits_90d": 92,
-      "pushed_at": "2026-11-27T17:36:05Z",
+      "commits_90d": 93,
+      "pushed_at": "2026-11-28T12:38:54Z",
       "updated_at": "2026-11-16T14:40:50Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Agentscreator/engram-memory": {
@@ -1819,14 +1819,14 @@
         "publishedAt": "2026-04-20T02:35:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "getzep/zep": {
       "canonical_repo": "getzep/zep",
       "url": "https://github.com/getzep/zep",
-      "stars": 5025,
-      "forks": 658,
+      "stars": 5026,
+      "forks": 659,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -1837,13 +1837,13 @@
       "commits_30d": 13,
       "commits_90d": 26,
       "pushed_at": "2026-11-17T19:37:32Z",
-      "updated_at": "2026-11-28T06:59:32Z",
+      "updated_at": "2026-11-28T20:16:45Z",
       "latest_release": {
         "tagName": "zep-ingest-v0.4.1",
         "publishedAt": "2026-11-17T19:37:33Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "engram-app/Engram": {
@@ -1856,18 +1856,18 @@
       "license_spdx": "NOASSERTION",
       "license_name": "Other",
       "default_branch": "main",
-      "head_sha": "ff55a2934059e20ff170f8747578dc3540dc2638",
-      "last_commit_at": "2026-11-27T11:19:15Z",
-      "commits_30d": 261,
-      "commits_90d": 741,
-      "pushed_at": "2026-11-28T05:08:38Z",
+      "head_sha": "95708ec3e4eaf8b8f5277610b38e562477540d20",
+      "last_commit_at": "2026-11-29T07:19:09Z",
+      "commits_30d": 255,
+      "commits_90d": 743,
+      "pushed_at": "2026-11-29T09:29:43Z",
       "updated_at": "2026-11-12T08:16:23Z",
       "latest_release": {
-        "tagName": "release-v0.97.0",
-        "publishedAt": "2026-11-27T07:06:20Z",
+        "tagName": "release-v0.98.0",
+        "publishedAt": "2026-11-28T23:01:55Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "kolegadev/Katra-Agentic-Memory": {
@@ -1882,18 +1882,18 @@
       "default_branch": "main",
       "head_sha": "62cba09a81e4e083b38e68eaca572f2d8acee940",
       "last_commit_at": "2026-10-29T15:13:48Z",
-      "commits_30d": 4,
+      "commits_30d": 0,
       "commits_90d": 119,
       "pushed_at": "2026-11-24T21:34:48Z",
       "updated_at": "2026-10-29T15:14:27Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "membaseai/membase": {
       "canonical_repo": "membaseai/membase",
       "url": "https://github.com/membaseai/membase",
-      "stars": 143,
+      "stars": 144,
       "forks": 18,
       "archived": false,
       "disabled": false,
@@ -1905,33 +1905,33 @@
       "commits_30d": 65,
       "commits_90d": 168,
       "pushed_at": "2026-11-25T07:14:22Z",
-      "updated_at": "2026-11-21T12:48:34Z",
+      "updated_at": "2026-11-28T09:55:24Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mnemosyne-oss/mnemosyne": {
       "canonical_repo": "mnemosyne-oss/mnemosyne",
       "url": "https://github.com/mnemosyne-oss/mnemosyne",
-      "stars": 3714,
-      "forks": 336,
+      "stars": 3718,
+      "forks": 335,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "353214c41e224f08595a2dd16df2d5a7f0ad438a",
-      "last_commit_at": "2026-11-28T05:18:17Z",
-      "commits_30d": 350,
+      "head_sha": "367a7fdf5cdc8b65c3cf20b7977b1a510066cef6",
+      "last_commit_at": "2026-11-28T21:16:25Z",
+      "commits_30d": 321,
       "commits_90d": 922,
-      "pushed_at": "2026-11-28T08:53:52Z",
-      "updated_at": "2026-11-28T02:27:47Z",
+      "pushed_at": "2026-11-29T05:54:48Z",
+      "updated_at": "2026-11-29T01:40:14Z",
       "latest_release": {
         "tagName": "v0.7.7",
         "publishedAt": "2026-10-27T18:53:39Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mnemoverse/mcp-memory-server": {
@@ -1946,7 +1946,7 @@
       "default_branch": "main",
       "head_sha": "1d1a892319ef08c46c4e3e14c313585060e0c543",
       "last_commit_at": "2026-11-18T23:39:58Z",
-      "commits_30d": 31,
+      "commits_30d": 17,
       "commits_90d": 142,
       "pushed_at": "2026-11-23T22:23:24Z",
       "updated_at": "2026-11-19T06:12:10Z",
@@ -1955,7 +1955,7 @@
         "publishedAt": "2026-11-13T23:33:49Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "aetna000/MemoryStackBench": {
@@ -1975,31 +1975,31 @@
       "pushed_at": "2026-09-11T14:39:28Z",
       "updated_at": "2026-09-20T16:01:01Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "OWASP/www-project-agent-memory-guard": {
       "canonical_repo": "OWASP/www-project-agent-memory-guard",
       "url": "https://github.com/OWASP/www-project-agent-memory-guard",
-      "stars": 214,
+      "stars": 215,
       "forks": 65,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
       "license_name": "Apache License 2.0",
       "default_branch": "main",
-      "head_sha": "2caaf9043c55fe1ccd7f1af994085d5fa06bd266",
-      "last_commit_at": "2026-11-28T01:05:34Z",
+      "head_sha": "ca9e73b3ca188eb4dbc27608abc888a4c88b634e",
+      "last_commit_at": "2026-11-29T01:05:40Z",
       "commits_30d": 67,
       "commits_90d": 246,
-      "pushed_at": "2026-11-28T01:05:35Z",
-      "updated_at": "2026-11-26T19:22:45Z",
+      "pushed_at": "2026-11-29T01:05:41Z",
+      "updated_at": "2026-11-29T08:44:42Z",
       "latest_release": {
         "tagName": "v0.4.0",
         "publishedAt": "2026-10-28T17:54:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Digital-Trust-Lab/mp-bench": {
@@ -2019,7 +2019,7 @@
       "pushed_at": "2026-06-28T22:54:07Z",
       "updated_at": "2026-11-09T09:45:10Z",
       "latest_release": null,
-      "collected_at": "2026-11-28T09:29:52+00:00",
+      "collected_at": "2026-11-29T09:30:50+00:00",
       "source": "https://api.github.com/graphql"
     }
   }

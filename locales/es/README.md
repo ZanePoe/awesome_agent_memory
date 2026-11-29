@@ -30,7 +30,7 @@ Las categorías describen la responsabilidad principal de cada proyecto y no imp
 
 ## Catálogo actual
 
-**89 proyectos, de los cuales 54 provienen de los tres informes originales y 35 se han añadido en esta ronda.** Verificación funcional: 2026-11-20; instantánea de métricas: `2026-11-28T09:29:52+00:00` (UTC).
+**89 proyectos, de los cuales 54 provienen de los tres informes originales y 35 se han añadido en esta ronda.** Verificación funcional: 2026-11-20; instantánea de métricas: `2026-11-29T09:30:50+00:00` (UTC).
 
 Dentro de cada categoría se estratifica primero por estado de mantenimiento y luego se ordena combinando estrellas (40%), commits en la rama por defecto a 90 días (35%) y último commit (25%). Los proyectos archivados van al final. La puntuación de mantenimiento solo describe popularidad y señales de actividad en GitHub; no representa la precisión de la memoria, el coste, la seguridad ni la madurez de producción.
 
@@ -40,18 +40,18 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento |
 | --- | --- | --- | --- | --- | --- |
-| [claude-mem](https://github.com/thedotmack/claude-mem) | Captura sesiones y actividad de herramientas, los comprime en SQLite/FTS5/Chroma y los recupera en sesiones posteriores. | 120,290 | 2,574 | 2026-11-26 | 99.6 |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | Gestiona hechos estructurados, experiencias, entidades y observaciones sintéticas mediante retain, recall y reflect. | 63,910 | 1,685 | 2026-11-27 | 98.3 |
-| [OpenViking](https://github.com/volcengine/OpenViking) | Gestiona de forma unificada recursos, memoria de largo plazo y Agent Skills mediante un sistema de archivos virtual navegable. | 42,960 | 1,484 | 2026-11-28 | 97.0 |
-| [Cognee](https://github.com/topoteretes/cognee) | Convierte documentos, código y conversaciones en entidades, relaciones y grafos de conocimiento/memoria consultables. | 33,682 | 3,067 | 2026-11-27 | 96.0 |
-| [agentmemory · rohitg00](https://github.com/rohitg00/agentmemory) | Servicio y complementos de memoria para agentes de programación que fusionan BM25, vectores opcionales y relaciones estructuradas. | 30,645 | 236 | 2026-11-27 | 91.5 |
-| [Engram · Gentleman Programming](https://github.com/Gentleman-Programming/engram) | Memoria persistente en Go/SQLite/FTS5 para agentes de programación, con MCP, HTTP, CLI y TUI. | 8,336 | 820 | 2026-11-24 | 90.3 |
-| [Graphiti](https://github.com/getzep/graphiti) | Extrae entidades y relaciones en tiempo real, construye un grafo de conocimiento bi-temporal y fusiona búsqueda léxica, vectorial y de grafo. | 33,156 | 164 | 2026-11-27 | 89.7 |
-| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Usa notas Markdown editables y relaciones semánticas como memoria de conocimiento compartida entre personas y máquinas. | 4,746 | 791 | 2026-11-27 | 89.1 |
-| [Mnemosyne · mnemosyne-oss](https://github.com/mnemosyne-oss/mnemosyne) | Capa de memoria multiframework basada en SQLite, local por defecto, con MCP e integraciones con varios agentes. | 3,714 | 922 | 2026-11-28 | 88.5 |
-| [Supermemory](https://github.com/supermemoryai/supermemory) | Plataforma de búsqueda híbrida y memoria para documentos, memorias y perfiles de usuario. | 31,884 | 130 | 2026-11-28 | 88.4 |
-| [Honcho](https://github.com/plastic-labs/honcho) | Forma de manera continua representaciones de los pares y comprensión colaborativa en torno a peer, session y workspace. | 8,319 | 317 | 2026-11-25 | 88.1 |
-| [Mem0](https://github.com/mem0ai/mem0) | Capa de personalización universal que extrae, actualiza, borra y recupera memorias a partir de las interacciones. | 69,572 | 69 | 2026-11-27 | 87.5 |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | Captura sesiones y actividad de herramientas, los comprime en SQLite/FTS5/Chroma y los recupera en sesiones posteriores. | 120,521 | 2,570 | 2026-11-26 | 99.3 |
+| [Hindsight](https://github.com/vectorize-io/hindsight) | Gestiona hechos estructurados, experiencias, entidades y observaciones sintéticas mediante retain, recall y reflect. | 64,080 | 1,671 | 2026-11-27 | 98.0 |
+| [OpenViking](https://github.com/volcengine/OpenViking) | Gestiona de forma unificada recursos, memoria de largo plazo y Agent Skills mediante un sistema de archivos virtual navegable. | 42,995 | 1,472 | 2026-11-28 | 96.8 |
+| [Cognee](https://github.com/topoteretes/cognee) | Convierte documentos, código y conversaciones en entidades, relaciones y grafos de conocimiento/memoria consultables. | 33,703 | 3,061 | 2026-11-28 | 96.1 |
+| [agentmemory · rohitg00](https://github.com/rohitg00/agentmemory) | Servicio y complementos de memoria para agentes de programación que fusionan BM25, vectores opcionales y relaciones estructuradas. | 30,666 | 309 | 2026-11-28 | 93.0 |
+| [Engram · Gentleman Programming](https://github.com/Gentleman-Programming/engram) | Memoria persistente en Go/SQLite/FTS5 para agentes de programación, con MCP, HTTP, CLI y TUI. | 8,344 | 817 | 2026-11-24 | 90.0 |
+| [Graphiti](https://github.com/getzep/graphiti) | Extrae entidades y relaciones en tiempo real, construye un grafo de conocimiento bi-temporal y fusiona búsqueda léxica, vectorial y de grafo. | 33,181 | 164 | 2026-11-27 | 89.4 |
+| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Usa notas Markdown editables y relaciones semánticas como memoria de conocimiento compartida entre personas y máquinas. | 4,757 | 763 | 2026-11-29 | 89.4 |
+| [Supermemory](https://github.com/supermemoryai/supermemory) | Plataforma de búsqueda híbrida y memoria para documentos, memorias y perfiles de usuario. | 31,886 | 131 | 2026-11-29 | 88.4 |
+| [Mnemosyne · mnemosyne-oss](https://github.com/mnemosyne-oss/mnemosyne) | Capa de memoria multiframework basada en SQLite, local por defecto, con MCP e integraciones con varios agentes. | 3,718 | 922 | 2026-11-28 | 88.4 |
+| [Honcho](https://github.com/plastic-labs/honcho) | Forma de manera continua representaciones de los pares y comprensión colaborativa en torno a peer, session y workspace. | 8,326 | 317 | 2026-11-25 | 87.8 |
+| [Mem0](https://github.com/mem0ai/mem0) | Capa de personalización universal que extrae, actualiza, borra y recupera memorias a partir de las interacciones. | 69,612 | 69 | 2026-11-27 | 87.2 |
 
 ## Índice de categorías
 
@@ -72,105 +72,105 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Hindsight](https://github.com/vectorize-io/hindsight) · ★Referencia de los informes | Gestiona hechos estructurados, experiencias, entidades y observaciones sintéticas mediante retain, recall y reflect. | 63,910 | 1,685 | 2026-11-27 | 98.3 | MIT |
-| [OpenViking](https://github.com/volcengine/OpenViking) · ★Referencia de los informes | Gestiona de forma unificada recursos, memoria de largo plazo y Agent Skills mediante un sistema de archivos virtual navegable. | 42,960 | 1,484 | 2026-11-28 | 97.0 | AGPL-3.0 |
-| [agentmemory · rohitg00](https://github.com/rohitg00/agentmemory) · ★Referencia de los informes | Servicio y complementos de memoria para agentes de programación que fusionan BM25, vectores opcionales y relaciones estructuradas. | 30,645 | 236 | 2026-11-27 | 91.5 | Apache-2.0 |
-| [Supermemory](https://github.com/supermemoryai/supermemory) · ★Referencia de los informes | Plataforma de búsqueda híbrida y memoria para documentos, memorias y perfiles de usuario. | 31,884 | 130 | 2026-11-28 | 88.4 | MIT |
-| [Honcho](https://github.com/plastic-labs/honcho) · ★Referencia de los informes | Forma de manera continua representaciones de los pares y comprensión colaborativa en torno a peer, session y workspace. | 8,319 | 317 | 2026-11-25 | 88.1 | AGPL-3.0 |
-| [Mem0](https://github.com/mem0ai/mem0) · ★Referencia de los informes | Capa de personalización universal que extrae, actualiza, borra y recupera memorias a partir de las interacciones. | 69,572 | 69 | 2026-11-27 | 87.5 | Apache-2.0 |
-| [Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) | Motor de memoria cognitiva de doble sistema y SDK de Python para escenarios de conversación, agentes y programación. | 1,944 | 604 | 2026-11-18 | 83.8 | Apache-2.0 |
-| [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Centro de memoria para equipos que convierte conversaciones, documentos y código en Chat Memory, Skills, LLM-Wiki y Code-Graph. | 31,244 | 60 | 2026-11-24 | 83.0 | MIT |
-| [MemOS](https://github.com/MemTensor/MemOS) · ★Referencia de los informes | Sistema operativo de memoria para agentes que cubre varios tipos de memoria, recuperación híbrida y evolución de habilidades. | 12,527 | 103 | 2026-11-09 | 79.2 | Apache-2.0 |
-| [Remnic](https://github.com/joshuaswarren/remnic) | Capa de memoria consciente del usuario: alcance, procedencia, correcciones, fronteras, calidad de recuperación y MCP/HTTP. | 235 | 740 | 2026-11-27 | 78.8 | MIT |
-| [MemMachine](https://github.com/MemMachine/MemMachine) · ★Referencia de los informes | Servicio de memoria de agentes universal con interfaces por usuario, proyecto y sesión. | 3,095 | 49 | 2026-11-26 | 74.3 | Apache-2.0 |
-| [Mnemon](https://github.com/mnemon-dev/mnemon) | Memoria persistente entre sesiones para agentes: organiza el conocimiento en estructura de grafo, con recuperación sensible a la intención e integración con varios hospedadores. | 751 | 121 | 2026-11-23 | 73.8 | Apache-2.0 |
-| [openJiuwen Agent Memory](https://github.com/openJiuwen-ai/agent-memory) | Aporta a los agentes extracción, almacenamiento, recuperación y migración de memorias en múltiples formas. | 134 | 179 | 2026-11-28 | 71.2 | Apache-2.0 |
-| [LongMemory](https://github.com/CaviraOSS/LongMemory) · ★Referencia de los informes | Memoria de largo plazo local en TypeScript/SQLite con procedencia, tiempo, selección de evidencia y presupuesto de tokens. | 4,596 | 19 | 2026-11-26 | 70.7 | Apache-2.0 |
-| [Membase](https://github.com/membaseai/membase) | Capa de memoria entre agentes con SDK, CLI y MCP, usable con cuenta gestionada o almacenamiento local. | 143 | 168 | 2026-11-25 | 70.3 | MIT |
-| [MIRIX](https://github.com/Mirix-AI/MIRIX) · ★Referencia de los informes | Sistema de memoria de largo plazo multitipo, multiagente y multimodal que sigue la actividad de trabajo y destila habilidades. | 3,521 | 23 | 2026-11-11 | 67.0 | Apache-2.0 |
-| [Agent Memory Lab](https://github.com/agent-memory-lab/agent-memory) · ★Referencia de los informes | Motor de memoria centrado en evidencia de origen, corrección de hechos, validez temporal y alcance. | 7 | 261 | 2026-11-14 | 60.0 | Apache-2.0 |
-| [mem9](https://github.com/mem9-ai/mem9) · ★Referencia de los informes | Ofrece memoria entre agentes e ingesta de sesiones, con varios backends de almacenamiento en el servidor. | 1,236 | 15 | 2026-11-04 | 59.5 | Apache-2.0 |
-| [Engram · TAIPANBOX](https://github.com/TAIPANBOX/engram) · ★Referencia de los informes | SQLite que aloja memoria episódica, semántica y procedimental, hechos bi-temporales, decaimiento y MCP. | 6 | 34 | 2026-11-27 | 51.5 | Apache-2.0 |
-| [Memori](https://github.com/MemoriLabs/Memori) · ★Referencia de los informes | Conecta la ingesta y la recuperación de memorias con las llamadas LLM existentes, en torno a la pertenencia de usuarios y procesos. | 17,631 | 2 | 2026-09-18 | 51.5 | Apache-2.0 |
-| [Agent MemoryForge](https://github.com/hellangleZ/Agent-MemoryForge) | Capa de memoria persistente, recuperable y auditable para agentes multiinquilino, con SDK y gateway. | 178 | 3 | 2026-09-29 | 38.6 | MIT |
-| [Memvid](https://github.com/memvid/memvid) · ★Referencia de los informes | Archivo único portable con núcleo Rust que ofrece recuperación híbrida y SDK multilenguaje. | 17,437 | 0 | 2026-07-14 | 39.4 | Apache-2.0 |
-| [Memobase](https://github.com/memodb-io/memobase) · ★Referencia de los informes | Mantiene la memoria de usuario de largo plazo en torno a perfiles y eventos temporales. | 2,968 | 0 | 2026-01-11 | 28.5 | Apache-2.0 |
+| [Hindsight](https://github.com/vectorize-io/hindsight) · ★Referencia de los informes | Gestiona hechos estructurados, experiencias, entidades y observaciones sintéticas mediante retain, recall y reflect. | 64,080 | 1,671 | 2026-11-27 | 98.0 | MIT |
+| [OpenViking](https://github.com/volcengine/OpenViking) · ★Referencia de los informes | Gestiona de forma unificada recursos, memoria de largo plazo y Agent Skills mediante un sistema de archivos virtual navegable. | 42,995 | 1,472 | 2026-11-28 | 96.8 | AGPL-3.0 |
+| [agentmemory · rohitg00](https://github.com/rohitg00/agentmemory) · ★Referencia de los informes | Servicio y complementos de memoria para agentes de programación que fusionan BM25, vectores opcionales y relaciones estructuradas. | 30,666 | 309 | 2026-11-28 | 93.0 | Apache-2.0 |
+| [Supermemory](https://github.com/supermemoryai/supermemory) · ★Referencia de los informes | Plataforma de búsqueda híbrida y memoria para documentos, memorias y perfiles de usuario. | 31,886 | 131 | 2026-11-29 | 88.4 | MIT |
+| [Honcho](https://github.com/plastic-labs/honcho) · ★Referencia de los informes | Forma de manera continua representaciones de los pares y comprensión colaborativa en torno a peer, session y workspace. | 8,326 | 317 | 2026-11-25 | 87.8 | AGPL-3.0 |
+| [Mem0](https://github.com/mem0ai/mem0) · ★Referencia de los informes | Capa de personalización universal que extrae, actualiza, borra y recupera memorias a partir de las interacciones. | 69,612 | 69 | 2026-11-27 | 87.2 | Apache-2.0 |
+| [Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) | Motor de memoria cognitiva de doble sistema y SDK de Python para escenarios de conversación, agentes y programación. | 1,949 | 604 | 2026-11-18 | 83.5 | Apache-2.0 |
+| [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Centro de memoria para equipos que convierte conversaciones, documentos y código en Chat Memory, Skills, LLM-Wiki y Code-Graph. | 31,252 | 59 | 2026-11-24 | 82.7 | MIT |
+| [Remnic](https://github.com/joshuaswarren/remnic) | Capa de memoria consciente del usuario: alcance, procedencia, correcciones, fronteras, calidad de recuperación y MCP/HTTP. | 235 | 742 | 2026-11-28 | 78.9 | MIT |
+| [MemOS](https://github.com/MemTensor/MemOS) · ★Referencia de los informes | Sistema operativo de memoria para agentes que cubre varios tipos de memoria, recuperación híbrida y evolución de habilidades. | 12,532 | 100 | 2026-11-09 | 78.8 | Apache-2.0 |
+| [MemMachine](https://github.com/MemMachine/MemMachine) · ★Referencia de los informes | Servicio de memoria de agentes universal con interfaces por usuario, proyecto y sesión. | 3,095 | 49 | 2026-11-26 | 74.0 | Apache-2.0 |
+| [Mnemon](https://github.com/mnemon-dev/mnemon) | Memoria persistente entre sesiones para agentes: organiza el conocimiento en estructura de grafo, con recuperación sensible a la intención e integración con varios hospedadores. | 751 | 108 | 2026-11-23 | 72.8 | Apache-2.0 |
+| [openJiuwen Agent Memory](https://github.com/openJiuwen-ai/agent-memory) | Aporta a los agentes extracción, almacenamiento, recuperación y migración de memorias en múltiples formas. | 134 | 176 | 2026-11-28 | 70.9 | Apache-2.0 |
+| [LongMemory](https://github.com/CaviraOSS/LongMemory) · ★Referencia de los informes | Memoria de largo plazo local en TypeScript/SQLite con procedencia, tiempo, selección de evidencia y presupuesto de tokens. | 4,598 | 18 | 2026-11-26 | 70.1 | Apache-2.0 |
+| [Membase](https://github.com/membaseai/membase) | Capa de memoria entre agentes con SDK, CLI y MCP, usable con cuenta gestionada o almacenamiento local. | 144 | 168 | 2026-11-25 | 70.1 | MIT |
+| [MIRIX](https://github.com/Mirix-AI/MIRIX) · ★Referencia de los informes | Sistema de memoria de largo plazo multitipo, multiagente y multimodal que sigue la actividad de trabajo y destila habilidades. | 3,521 | 23 | 2026-11-11 | 66.7 | Apache-2.0 |
+| [Agent Memory Lab](https://github.com/agent-memory-lab/agent-memory) · ★Referencia de los informes | Motor de memoria centrado en evidencia de origen, corrección de hechos, validez temporal y alcance. | 7 | 261 | 2026-11-14 | 59.8 | Apache-2.0 |
+| [mem9](https://github.com/mem9-ai/mem9) · ★Referencia de los informes | Ofrece memoria entre agentes e ingesta de sesiones, con varios backends de almacenamiento en el servidor. | 1,236 | 15 | 2026-11-04 | 59.3 | Apache-2.0 |
+| [Memori](https://github.com/MemoriLabs/Memori) · ★Referencia de los informes | Conecta la ingesta y la recuperación de memorias con las llamadas LLM existentes, en torno a la pertenencia de usuarios y procesos. | 17,674 | 2 | 2026-09-18 | 51.4 | Apache-2.0 |
+| [Engram · TAIPANBOX](https://github.com/TAIPANBOX/engram) · ★Referencia de los informes | SQLite que aloja memoria episódica, semántica y procedimental, hechos bi-temporales, decaimiento y MCP. | 6 | 34 | 2026-11-27 | 51.3 | Apache-2.0 |
+| [Agent MemoryForge](https://github.com/hellangleZ/Agent-MemoryForge) | Capa de memoria persistente, recuperable y auditable para agentes multiinquilino, con SDK y gateway. | 178 | 3 | 2026-09-29 | 38.5 | MIT |
+| [Memvid](https://github.com/memvid/memvid) · ★Referencia de los informes | Archivo único portable con núcleo Rust que ofrece recuperación híbrida y SDK multilenguaje. | 17,439 | 0 | 2026-07-14 | 39.3 | Apache-2.0 |
+| [Memobase](https://github.com/memodb-io/memobase) · ★Referencia de los informes | Mantiene la memoria de usuario de largo plazo en torno a perfiles y eventos temporales. | 2,967 | 0 | 2026-01-11 | 28.5 | Apache-2.0 |
 | [Engram · HBarefoot](https://github.com/HBarefoot/engram) · ★Referencia de los informes | Librería de memoria en proceso (TypeScript/SQLite) con embeddings locales, MCP y una Skill de uso. | 9 | 0 | 2026-07-07 | 13.0 | MIT |
 | [agent-memory · ivanzwb](https://github.com/ivanzwb/agent-memory) · ★Referencia de los informes | Librería de memoria embebida en TypeScript con memoria de trabajo, de sesión, de largo plazo y base de conocimiento. | 4 | 0 | 2026-04-13 | 7.5 | MIT |
-| [MEMANTO](https://github.com/Jahvis/memanto-ai-memory) · ★Referencia de los informes | Servicio de memoria con versionado y metadatos de origen, envuelto en las primitivas remember, recall y answer. | 1 | 0 | 2026-06-05 | 6.0 | MIT |
+| [MEMANTO](https://github.com/Jahvis/memanto-ai-memory) · ★Referencia de los informes | Servicio de memoria con versionado y metadatos de origen, envuelto en las primitivas remember, recall y answer. | 1 | 0 | 2026-06-05 | 5.9 | MIT |
 | [OpenMemory · tawanorg](https://github.com/tawanorg/OpenMemory) | Servicio autoalojado de memoria semántica y de contexto de largo plazo, independiente del framework. | 1 | 0 | 2025-10-26 | 2.7 | MIT |
 
 ### Archivos como fuente de verdad y memoria auditable
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Engram · Gentleman Programming](https://github.com/Gentleman-Programming/engram) | Memoria persistente en Go/SQLite/FTS5 para agentes de programación, con MCP, HTTP, CLI y TUI. | 8,336 | 820 | 2026-11-24 | 90.3 | MIT |
-| [Basic Memory](https://github.com/basicmachines-co/basic-memory) · ★Referencia de los informes | Usa notas Markdown editables y relaciones semánticas como memoria de conocimiento compartida entre personas y máquinas. | 4,746 | 791 | 2026-11-27 | 89.1 | AGPL-3.0 |
-| [Mnemosyne · mnemosyne-oss](https://github.com/mnemosyne-oss/mnemosyne) | Capa de memoria multiframework basada en SQLite, local por defecto, con MCP e integraciones con varios agentes. | 3,714 | 922 | 2026-11-28 | 88.5 | MIT |
-| [EverOS](https://github.com/EverMind-AI/EverOS) · ★Referencia de los informes | Gestiona episodios/perfiles de usuario y casos/habilidades de agentes con Markdown como fuente de verdad e índice local. | 14,019 | 122 | 2026-11-25 | 84.5 | Apache-2.0 |
-| [agent-memory · tigerless](https://github.com/tigerless-labs/agent-memory) · ★Referencia de los informes | Markdown como fuente de verdad, SQLite como índice reconstruible y una capa independiente de consolidación en reposo. | 3,966 | 381 | 2026-11-12 | 83.2 | MIT |
-| [ReMe](https://github.com/agentscope-ai/ReMe) · ★Referencia de los informes | Organiza hechos y experiencias con Markdown, frontmatter y wikilinks; búsqueda léxica, vectorial y expansión relacional. | 3,860 | 187 | 2026-11-26 | 82.6 | Apache-2.0 |
-| [MemSearch](https://github.com/zilliztech/memsearch) · ★Referencia de los informes | Markdown como fuente de verdad con índice derivado en Milvus: vectorial/BM25/RRF y expansión progresiva. | 2,958 | 68 | 2026-11-27 | 76.3 | MIT |
-| [Sibyl Memory](https://github.com/Sibyl-Labs/Sibyl-Memory) | Familia de memoria de largo plazo en archivo único, sin base vectorial, con adaptadores SDK, CLI, MCP, Hermes y LangGraph. | 191 | 40 | 2026-11-19 | 61.9 | MIT |
-| [Agent Memory Vault](https://github.com/mcncarl/agent-memory-vault) | Depósito de memoria compartida Markdown-first para Claude Code/Codex con Git, índices y auditoría. | 350 | 4 | 2026-10-04 | 43.0 | MIT |
-| [Engram · shiblon](https://github.com/shiblon/engram) · ★Referencia de los informes | Un binario único con SQLite gestiona memoria de corto y largo plazo, preferencias y personalidad. | 19 | 24 | 2026-10-06 | 42.4 | Apache-2.0 |
+| [Engram · Gentleman Programming](https://github.com/Gentleman-Programming/engram) | Memoria persistente en Go/SQLite/FTS5 para agentes de programación, con MCP, HTTP, CLI y TUI. | 8,344 | 817 | 2026-11-24 | 90.0 | MIT |
+| [Basic Memory](https://github.com/basicmachines-co/basic-memory) · ★Referencia de los informes | Usa notas Markdown editables y relaciones semánticas como memoria de conocimiento compartida entre personas y máquinas. | 4,757 | 763 | 2026-11-29 | 89.4 | AGPL-3.0 |
+| [Mnemosyne · mnemosyne-oss](https://github.com/mnemosyne-oss/mnemosyne) | Capa de memoria multiframework basada en SQLite, local por defecto, con MCP e integraciones con varios agentes. | 3,718 | 922 | 2026-11-28 | 88.4 | MIT |
+| [EverOS](https://github.com/EverMind-AI/EverOS) · ★Referencia de los informes | Gestiona episodios/perfiles de usuario y casos/habilidades de agentes con Markdown como fuente de verdad e índice local. | 14,022 | 122 | 2026-11-25 | 84.2 | Apache-2.0 |
+| [agent-memory · tigerless](https://github.com/tigerless-labs/agent-memory) · ★Referencia de los informes | Markdown como fuente de verdad, SQLite como índice reconstruible y una capa independiente de consolidación en reposo. | 3,969 | 381 | 2026-11-12 | 83.0 | MIT |
+| [ReMe](https://github.com/agentscope-ai/ReMe) · ★Referencia de los informes | Organiza hechos y experiencias con Markdown, frontmatter y wikilinks; búsqueda léxica, vectorial y expansión relacional. | 3,865 | 185 | 2026-11-26 | 82.3 | Apache-2.0 |
+| [MemSearch](https://github.com/zilliztech/memsearch) · ★Referencia de los informes | Markdown como fuente de verdad con índice derivado en Milvus: vectorial/BM25/RRF y expansión progresiva. | 2,966 | 66 | 2026-11-27 | 75.8 | MIT |
+| [Sibyl Memory](https://github.com/Sibyl-Labs/Sibyl-Memory) | Familia de memoria de largo plazo en archivo único, sin base vectorial, con adaptadores SDK, CLI, MCP, Hermes y LangGraph. | 196 | 35 | 2026-11-19 | 61.0 | MIT |
+| [Engram · shiblon](https://github.com/shiblon/engram) · ★Referencia de los informes | Un binario único con SQLite gestiona memoria de corto y largo plazo, preferencias y personalidad. | 19 | 24 | 2026-10-06 | 42.2 | Apache-2.0 |
+| [Agent Memory Vault](https://github.com/mcncarl/agent-memory-vault) | Depósito de memoria compartida Markdown-first para Claude Code/Codex con Git, índices y auditoría. | 350 | 2 | 2026-10-04 | 40.0 | MIT |
 | [Engram · B12Labs](https://github.com/B12Labs/engram) · ★Referencia de los informes | Formato portátil de memoria en un solo archivo con compresión de grafos y búsqueda rápida/híbrida/profunda. | 1 | 0 | 2026-04-15 | 4.4 | MIT |
 
 ### Grafos, entidades y memoria temporal
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Cognee](https://github.com/topoteretes/cognee) · ★Referencia de los informes | Convierte documentos, código y conversaciones en entidades, relaciones y grafos de conocimiento/memoria consultables. | 33,682 | 3,067 | 2026-11-27 | 96.0 | Apache-2.0 |
-| [Graphiti](https://github.com/getzep/graphiti) · ★Referencia de los informes | Extrae entidades y relaciones en tiempo real, construye un grafo de conocimiento bi-temporal y fusiona búsqueda léxica, vectorial y de grafo. | 33,156 | 164 | 2026-11-27 | 89.7 | Apache-2.0 |
-| [CortexDB](https://github.com/liliang-cn/cortexdb) | Combina grafo de conocimiento, restricciones y razonamiento trazable dentro de un único archivo SQLite. | 533 | 588 | 2026-11-27 | 81.5 | MIT |
-| [Neo4j Agent Memory](https://github.com/neo4j-labs/agent-memory) | Memoria de agente basada en grafos y context graph: almacena conversaciones, entidades, relaciones y trayectorias de razonamiento. | 617 | 201 | 2026-10-27 | 69.8 | Apache-2.0 |
-| [Memoir](https://github.com/zhangfengcdt/memoir) | Memoria de agente jerárquica con control de versiones estilo Git. | 648 | 33 | 2026-10-27 | 59.8 | Apache-2.0 |
-| [Lemmalog](https://github.com/JordyZomer/lemmalog) | Construye la memoria del agente con reglas Datalog, hechos de origen y derivación incremental. | 352 | 28 | 2026-10-01 | 52.5 | MIT |
-| [Memory Graph](https://github.com/memory-graph/memory-graph) | Servicio MCP de memoria con seguimiento de relaciones y consultas de grafo para agentes de programación. | 260 | 3 | 2026-09-16 | 38.3 | MIT |
+| [Cognee](https://github.com/topoteretes/cognee) · ★Referencia de los informes | Convierte documentos, código y conversaciones en entidades, relaciones y grafos de conocimiento/memoria consultables. | 33,703 | 3,061 | 2026-11-28 | 96.1 | Apache-2.0 |
+| [Graphiti](https://github.com/getzep/graphiti) · ★Referencia de los informes | Extrae entidades y relaciones en tiempo real, construye un grafo de conocimiento bi-temporal y fusiona búsqueda léxica, vectorial y de grafo. | 33,181 | 164 | 2026-11-27 | 89.4 | Apache-2.0 |
+| [CortexDB](https://github.com/liliang-cn/cortexdb) | Combina grafo de conocimiento, restricciones y razonamiento trazable dentro de un único archivo SQLite. | 534 | 591 | 2026-11-29 | 81.8 | MIT |
+| [Neo4j Agent Memory](https://github.com/neo4j-labs/agent-memory) | Memoria de agente basada en grafos y context graph: almacena conversaciones, entidades, relaciones y trayectorias de razonamiento. | 617 | 201 | 2026-10-27 | 69.6 | Apache-2.0 |
+| [Memoir](https://github.com/zhangfengcdt/memoir) | Memoria de agente jerárquica con control de versiones estilo Git. | 648 | 33 | 2026-10-27 | 59.6 | Apache-2.0 |
+| [Lemmalog](https://github.com/JordyZomer/lemmalog) | Construye la memoria del agente con reglas Datalog, hechos de origen y derivación incremental. | 353 | 25 | 2026-10-01 | 51.7 | MIT |
+| [Memory Graph](https://github.com/memory-graph/memory-graph) | Servicio MCP de memoria con seguimiento de relaciones y consultas de grafo para agentes de programación. | 260 | 3 | 2026-09-16 | 38.1 | MIT |
 
 ### Agentes de programación y memoria MCP
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [claude-mem](https://github.com/thedotmack/claude-mem) · ★Referencia de los informes | Captura sesiones y actividad de herramientas, los comprime en SQLite/FTS5/Chroma y los recupera en sesiones posteriores. | 120,290 | 2,574 | 2026-11-26 | 99.6 | Apache-2.0 |
-| [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service) · ★Referencia de los informes | Ofrece memoria semántica, relaciones y consolidación en segundo plano vía MCP/REST, con varios backends de almacenamiento. | 2,164 | 724 | 2026-11-27 | 86.5 | Apache-2.0 |
-| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | Complemento de memoria jerárquica para DeepSeek Harness que combina memoria en tiempo de ejecución, documentación del proyecto y backends de memoria de largo plazo intercambiables. | 1,152 | 1,660 | 2026-11-26 | 84.0 | MIT |
-| [Memorix](https://github.com/AVIDS2/memorix) | Memoria compartida entre hospedadores para varios agentes de programación a través de MCP. | 954 | 178 | 2026-11-27 | 77.8 | Apache-2.0 |
-| [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory) | Memoria Git-native para agentes de programación con MCP embebido y lectura progresiva. | 878 | 247 | 2026-11-21 | 77.7 | MIT |
-| [projectmem](https://github.com/riponcm/projectmem) · ★Referencia de los informes | Registra issues, intentos, arreglos y decisiones como log de eventos para que los agentes de programación no repitan fracasos. | 886 | 135 | 2026-11-28 | 76.2 | MIT |
-| [Mnemoverse Memory Server](https://github.com/mnemoverse/mcp-memory-server) | Memoria persistente gestionada vía MCP con re-ranking por retroalimentación y salas compartidas entre agentes. | 30 | 142 | 2026-11-18 | 62.4 | MIT |
-| [Codex Honcho](https://github.com/plastic-labs/codex-honcho) · ★Referencia de los informes | Integración oficial que conecta sesiones de Codex, actividad de herramientas e inyección de contexto con Honcho. | 66 | 1 | 2026-09-01 | 28.0 | MIT |
-| [MegaMemory](https://github.com/0xK3vin/MegaMemory) | Grafo de conocimiento de proyecto persistente, búsqueda semántica y servicio MCP para agentes de programación. | 738 | 0 | 2026-05-03 | 25.4 | MIT |
+| [claude-mem](https://github.com/thedotmack/claude-mem) · ★Referencia de los informes | Captura sesiones y actividad de herramientas, los comprime en SQLite/FTS5/Chroma y los recupera en sesiones posteriores. | 120,521 | 2,570 | 2026-11-26 | 99.3 | Apache-2.0 |
+| [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service) · ★Referencia de los informes | Ofrece memoria semántica, relaciones y consolidación en segundo plano vía MCP/REST, con varios backends de almacenamiento. | 2,167 | 727 | 2026-11-29 | 86.7 | Apache-2.0 |
+| [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | Complemento de memoria jerárquica para DeepSeek Harness que combina memoria en tiempo de ejecución, documentación del proyecto y backends de memoria de largo plazo intercambiables. | 1,158 | 1,627 | 2026-11-29 | 84.4 | MIT |
+| [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory) | Memoria Git-native para agentes de programación con MCP embebido y lectura progresiva. | 879 | 251 | 2026-11-29 | 79.7 | MIT |
+| [Memorix](https://github.com/AVIDS2/memorix) | Memoria compartida entre hospedadores para varios agentes de programación a través de MCP. | 957 | 178 | 2026-11-27 | 77.6 | Apache-2.0 |
+| [projectmem](https://github.com/riponcm/projectmem) · ★Referencia de los informes | Registra issues, intentos, arreglos y decisiones como log de eventos para que los agentes de programación no repitan fracasos. | 885 | 135 | 2026-11-28 | 76.0 | MIT |
+| [Mnemoverse Memory Server](https://github.com/mnemoverse/mcp-memory-server) | Memoria persistente gestionada vía MCP con re-ranking por retroalimentación y salas compartidas entre agentes. | 30 | 142 | 2026-11-18 | 62.1 | MIT |
+| [Codex Honcho](https://github.com/plastic-labs/codex-honcho) · ★Referencia de los informes | Integración oficial que conecta sesiones de Codex, actividad de herramientas e inyección de contexto con Honcho. | 66 | 1 | 2026-09-01 | 27.9 | MIT |
+| [MegaMemory](https://github.com/0xK3vin/MegaMemory) | Grafo de conocimiento de proyecto persistente, búsqueda semántica y servicio MCP para agentes de programación. | 739 | 0 | 2026-05-03 | 25.4 | MIT |
 | [mcp-mem0](https://github.com/coleam00/mcp-mem0) | Envuelve la memoria de largo plazo de Mem0 como servicio MCP para clientes de agentes. | 686 | 0 | 2025-04-13 | 22.7 | MIT |
 
 ### Experiencia, habilidades y memoria procedimental
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [memU](https://github.com/NevaMind-AI/memU) · ★Referencia de los informes | Memoria personal entre agentes y puente con hospedadores: los agentes destilan Markdown y Skills de memoria. | 14,648 | 65 | 2026-11-27 | 81.6 | Apache-2.0 |
-| [Mengram](https://github.com/alibaizhanov/mengram) · ★Referencia de los informes | Organiza memoria semántica, episódica y procedimental, y mejora los flujos de trabajo con retroalimentación de los fallos. | 207 | 83 | 2026-11-09 | 63.8 | Apache-2.0 |
-| [LangMem](https://github.com/langchain-ai/langmem) · ★Referencia de los informes | Extrae hechos de largo plazo de las conversaciones, busca memorias y optimiza el comportamiento del agente a partir de sus experiencias. | 1,793 | 13 | 2026-11-16 | 62.8 | MIT |
-| [Engram · vincents-ai](https://github.com/vincents-ai/engram) · ★Referencia de los informes · Aviso de licencia | Contexto de proyecto distribuido, tareas, razonamiento y conocimiento de equipo para sistemas multiagente. | 25 | 9 | 2026-11-17 | 46.5 | AGPL-3.0-or-later o licencia comercial |
-| [Acontext](https://github.com/memodb-io/Acontext) · ★Referencia de los informes · Archivado/histórico | Destila de ejecuciones y artefactos de agentes experiencias operativas y Skills legibles y editables. | 3,697 | 2 | 2026-10-24 | 51.7 | Apache-2.0 |
+| [memU](https://github.com/NevaMind-AI/memU) · ★Referencia de los informes | Memoria personal entre agentes y puente con hospedadores: los agentes destilan Markdown y Skills de memoria. | 14,649 | 61 | 2026-11-27 | 80.9 | Apache-2.0 |
+| [Mengram](https://github.com/alibaizhanov/mengram) · ★Referencia de los informes | Organiza memoria semántica, episódica y procedimental, y mejora los flujos de trabajo con retroalimentación de los fallos. | 207 | 82 | 2026-11-09 | 63.5 | Apache-2.0 |
+| [LangMem](https://github.com/langchain-ai/langmem) · ★Referencia de los informes | Extrae hechos de largo plazo de las conversaciones, busca memorias y optimiza el comportamiento del agente a partir de sus experiencias. | 1,794 | 13 | 2026-11-16 | 62.5 | MIT |
+| [Engram · vincents-ai](https://github.com/vincents-ai/engram) · ★Referencia de los informes · Aviso de licencia | Contexto de proyecto distribuido, tareas, razonamiento y conocimiento de equipo para sistemas multiagente. | 25 | 9 | 2026-11-17 | 46.2 | AGPL-3.0-or-later o licencia comercial |
+| [Acontext](https://github.com/memodb-io/Acontext) · ★Referencia de los informes · Archivado/histórico | Destila de ejecuciones y artefactos de agentes experiencias operativas y Skills legibles y editables. | 3,697 | 2 | 2026-10-24 | 51.5 | Apache-2.0 |
 
 ### Implementaciones de investigación y evaluación
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) | Protección en tiempo de ejecución e implementación de referencia contra la contaminación de memoria y contexto de agentes. | 214 | 246 | 2026-11-28 | 74.6 | Apache-2.0 |
-| [Agent Memory Leaderboard](https://github.com/AML-memory/agent-memory-leaderboard) · Aviso de licencia | Recopila resultados de evaluaciones y material comparativo de sistemas de memoria para agentes. | 1,311 | 4 | 2026-11-27 | 58.7 | Pendiente de verificación |
-| [MemT-1.0](https://github.com/MemTensor/MemT-1.0) · Aviso de licencia | Familia de modelos de memoria que explora lectura/escritura nativa de memoria en el modelo y Mixture-of-Storage. | 618 | 7 | 2026-11-20 | 56.9 | PolyForm Noncommercial-1.0.0 |
-| [Agent Memory Benchmarks](https://github.com/RonsenbergVI/agent-memory-benchmarks) | Ofrece evaluación abierta e implementaciones de referencia para sistemas de memoria de agentes como LongMemEval o LoCoMo. | 2 | 187 | 2026-11-09 | 53.6 | MIT |
-| [MemForest · Concyclics](https://github.com/Concyclics/MemForest) · ★Referencia de los informes | Organiza la memoria de largo plazo con un índice temporal jerárquico y ofrece una interfaz experimental en Python. | 37 | 10 | 2026-11-11 | 46.9 | MIT |
-| [MemSkill](https://github.com/ViktorAxelsen/MemSkill) | Modela operaciones de memoria —extracción, consolidación, poda— como Skills aprendibles y evolutivas. | 609 | 3 | 2026-10-01 | 43.2 | Apache-2.0 |
-| [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) · ★Referencia de los informes | Evalúa la construcción y el uso de la memoria de los agentes mediante interacción multiturno incremental. | 491 | 3 | 2026-09-25 | 41.6 | MIT |
-| [MemForest · EventTree](https://github.com/Celina-love-sweet/MemForest) · ★Referencia de los informes | Segmenta mediante EventTree y fusiona y comprime de forma progresiva la memoria de largo plazo. | 66 | 4 | 2026-09-17 | 34.9 | MIT |
-| [T-Mem](https://github.com/Sherlockwz/T-Mem) · ★Referencia de los informes | Genera al escribir pistas de activación para consultas futuras y combina índices de hechos y escenarios para estudiar la recuperación asociativa. | 200 | 2 | 2026-09-09 | 34.9 | MIT |
-| [MemoryStackBench](https://github.com/aetna000/MemoryStackBench) | Evaluación automatizada de seguridad, evidencia, integridad del borrado y auditabilidad de la memoria de agentes. | 6 | 6 | 2026-09-11 | 28.2 | Apache-2.0 |
-| [Agent Memory Radar](https://github.com/H20Zhang/Agent-Memory-Radar) · Aviso de licencia | Radar de investigación que compila mecanismos de memoria, benchmarks, contaminación, olvido y evidencia de recuperación. | 3 | 6 | 2026-09-11 | 26.2 | CC-BY-4.0 contenido / MIT código |
-| [SimpleMem](https://github.com/aiming-lab/SimpleMem) · ★Referencia de los informes | Investiga la compresión con estructura semántica, la consolidación de memorias y la recuperación adaptativa. | 3,883 | 0 | 2026-07-24 | 34.8 | MIT |
-| [MemoryOS](https://github.com/BAI-LAB/MemoryOS) · ★Referencia de los informes | Investiga la memoria jerárquica de corto, medio y largo plazo, su actualización y la gestión de perfiles de usuario. | 1,630 | 0 | 2026-07-07 | 30.8 | Apache-2.0 |
-| [A-MEM](https://github.com/agiresearch/A-mem) · ★Referencia de los informes | Toma prestado Zettelkasten para organizar, enlazar y evolucionar notas de memoria de forma automática. | 1,220 | 0 | 2025-12-12 | 25.2 | MIT |
+| [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) | Protección en tiempo de ejecución e implementación de referencia contra la contaminación de memoria y contexto de agentes. | 215 | 246 | 2026-11-29 | 74.6 | Apache-2.0 |
+| [Agent Memory Leaderboard](https://github.com/AML-memory/agent-memory-leaderboard) · Aviso de licencia | Recopila resultados de evaluaciones y material comparativo de sistemas de memoria para agentes. | 1,330 | 4 | 2026-11-27 | 58.5 | Pendiente de verificación |
+| [MemT-1.0](https://github.com/MemTensor/MemT-1.0) · Aviso de licencia | Familia de modelos de memoria que explora lectura/escritura nativa de memoria en el modelo y Mixture-of-Storage. | 631 | 7 | 2026-11-20 | 56.7 | PolyForm Noncommercial-1.0.0 |
+| [Agent Memory Benchmarks](https://github.com/RonsenbergVI/agent-memory-benchmarks) | Ofrece evaluación abierta e implementaciones de referencia para sistemas de memoria de agentes como LongMemEval o LoCoMo. | 2 | 187 | 2026-11-09 | 53.4 | MIT |
+| [MemForest · Concyclics](https://github.com/Concyclics/MemForest) · ★Referencia de los informes | Organiza la memoria de largo plazo con un índice temporal jerárquico y ofrece una interfaz experimental en Python. | 37 | 10 | 2026-11-11 | 46.7 | MIT |
+| [MemSkill](https://github.com/ViktorAxelsen/MemSkill) | Modela operaciones de memoria —extracción, consolidación, poda— como Skills aprendibles y evolutivas. | 610 | 3 | 2026-10-01 | 43.1 | Apache-2.0 |
+| [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) · ★Referencia de los informes | Evalúa la construcción y el uso de la memoria de los agentes mediante interacción multiturno incremental. | 491 | 3 | 2026-09-25 | 41.5 | MIT |
+| [MemForest · EventTree](https://github.com/Celina-love-sweet/MemForest) · ★Referencia de los informes | Segmenta mediante EventTree y fusiona y comprime de forma progresiva la memoria de largo plazo. | 66 | 4 | 2026-09-17 | 34.8 | MIT |
+| [T-Mem](https://github.com/Sherlockwz/T-Mem) · ★Referencia de los informes | Genera al escribir pistas de activación para consultas futuras y combina índices de hechos y escenarios para estudiar la recuperación asociativa. | 200 | 2 | 2026-09-09 | 34.8 | MIT |
+| [MemoryStackBench](https://github.com/aetna000/MemoryStackBench) | Evaluación automatizada de seguridad, evidencia, integridad del borrado y auditabilidad de la memoria de agentes. | 6 | 6 | 2026-09-11 | 28.1 | Apache-2.0 |
+| [Agent Memory Radar](https://github.com/H20Zhang/Agent-Memory-Radar) · Aviso de licencia | Radar de investigación que compila mecanismos de memoria, benchmarks, contaminación, olvido y evidencia de recuperación. | 4 | 5 | 2026-09-11 | 26.0 | CC-BY-4.0 contenido / MIT código |
+| [SimpleMem](https://github.com/aiming-lab/SimpleMem) · ★Referencia de los informes | Investiga la compresión con estructura semántica, la consolidación de memorias y la recuperación adaptativa. | 3,884 | 0 | 2026-07-24 | 34.7 | MIT |
+| [MemoryOS](https://github.com/BAI-LAB/MemoryOS) · ★Referencia de los informes | Investiga la memoria jerárquica de corto, medio y largo plazo, su actualización y la gestión de perfiles de usuario. | 1,629 | 0 | 2026-07-07 | 30.7 | Apache-2.0 |
+| [A-MEM](https://github.com/agiresearch/A-mem) · ★Referencia de los informes | Toma prestado Zettelkasten para organizar, enlazar y evolucionar notas de memoria de forma automática. | 1,219 | 0 | 2025-12-12 | 25.2 | MIT |
 | [agentmemory · JordanMcCann](https://github.com/JordanMcCann/agentmemory) · ★Referencia de los informes | Estudia la recuperación multiseñal: semántica, léxica, grafo, importancia y tiempo. | 46 | 0 | 2026-03-26 | 15.0 | MIT |
 | [MPBench](https://github.com/Digital-Trust-Lab/mp-bench) | Dataset de ataques de contaminación de memoria que evalúa escritura persistente, recuperación posterior y activación conductual. | 7 | 0 | 2026-06-28 | 11.8 | Apache-2.0 |
 | [agent-memory-bench](https://github.com/thomasfevre/agent-memory-bench) · Aviso de licencia | Evaluación de memoria auditable centrada en aciertos de evidencia, respuestas y comportamiento de recuperación. | 0 | 0 | 2026-07-30 | 6.5 | Pendiente de verificación |
@@ -181,19 +181,19 @@ Solo se muestran los candidatos principales con licencia abierta verificada y co
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [QMD](https://github.com/tobi/qmd) · ★Referencia de los informes | BM25, vectores, expansión de consultas, rerank y MCP para Markdown y documentos locales. | 31,676 | 130 | 2026-11-20 | 86.5 | MIT |
-| [Awesome Agent Memory · mnemoverse](https://github.com/mnemoverse/awesome-agent-memory) | Índice externo de sistemas, frameworks, benchmarks e investigación sobre memoria de agentes. | 68 | 92 | 2026-11-27 | 65.0 | CC0-1.0 |
-| [Letta / MemGPT](https://github.com/letta-ai/letta) · ★Referencia de los informes | Plataforma completa de agentes centrada en el estado persistente y la autogestión del contexto por el propio agente. | 25,572 | 4 | 2026-10-18 | 60.3 | Apache-2.0 |
+| [QMD](https://github.com/tobi/qmd) · ★Referencia de los informes | BM25, vectores, expansión de consultas, rerank y MCP para Markdown y documentos locales. | 31,709 | 130 | 2026-11-20 | 86.2 | MIT |
+| [Awesome Agent Memory · mnemoverse](https://github.com/mnemoverse/awesome-agent-memory) | Índice externo de sistemas, frameworks, benchmarks e investigación sobre memoria de agentes. | 68 | 93 | 2026-11-28 | 65.0 | CC0-1.0 |
+| [Letta / MemGPT](https://github.com/letta-ai/letta) · ★Referencia de los informes | Plataforma completa de agentes centrada en el estado persistente y la autogestión del contexto por el propio agente. | 25,579 | 4 | 2026-10-18 | 60.1 | Apache-2.0 |
 | [MineContext](https://github.com/volcengine/MineContext) · ★Referencia de los informes | Genera actividades, resúmenes y material consultable a partir de contexto digital como la pantalla. | 5,559 | 0 | 2026-05-07 | 32.5 | Apache-2.0 |
-| [MCP Memory Server](https://github.com/modelcontextprotocol/servers) · ★Referencia de los informes · Archivado/histórico · Aviso de licencia | Componentes de memoria entities, relations y observations del repositorio padre oficial de MCP servers. | 92,309 | 1,221 | 2026-11-27 | 99.5 | Transición Apache-2.0 / MIT; documentación CC-BY-4.0 |
+| [MCP Memory Server](https://github.com/modelcontextprotocol/servers) · ★Referencia de los informes · Archivado/histórico · Aviso de licencia | Componentes de memoria entities, relations y observations del repositorio padre oficial de MCP servers. | 92,336 | 1,219 | 2026-11-27 | 99.2 | Transición Apache-2.0 / MIT; documentación CC-BY-4.0 |
 
 ### Histórico, archivado y licencias restringidas
 
 | Proyecto | Propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Engram App](https://github.com/engram-app/Engram) · ★Referencia de los informes · Aviso de licencia | Proyecto source-visible con memoria cognitiva e integración de agentes. | 2 | 741 | 2026-11-27 | 63.6 | PolyForm Small Business-1.0.0 / licencia comercial |
-| [Katra](https://github.com/kolegadev/Katra-Agentic-Memory) · Aviso de licencia | Dispositivo MCP de memoria cognitiva con episodios, semántica, grafos y consolidación en reposo. | 9 | 119 | 2026-10-29 | 52.9 | BSL-1.1 |
-| [Zep Legacy Community Edition](https://github.com/getzep/zep) · ★Referencia de los informes · Archivado/histórico | La antigua Community Edition de Zep y ejemplos de integración con el producto cloud actual. | 5,025 | 26 | 2026-11-17 | 70.4 | Apache-2.0 |
+| [Engram App](https://github.com/engram-app/Engram) · ★Referencia de los informes · Aviso de licencia | Proyecto source-visible con memoria cognitiva e integración de agentes. | 2 | 743 | 2026-11-29 | 63.8 | PolyForm Small Business-1.0.0 / licencia comercial |
+| [Katra](https://github.com/kolegadev/Katra-Agentic-Memory) · Aviso de licencia | Dispositivo MCP de memoria cognitiva con episodios, semántica, grafos y consolidación en reposo. | 9 | 119 | 2026-10-29 | 52.7 | BSL-1.1 |
+| [Zep Legacy Community Edition](https://github.com/getzep/zep) · ★Referencia de los informes · Archivado/histórico | La antigua Community Edition de Zep y ejemplos de integración con el producto cloud actual. | 5,026 | 26 | 2026-11-17 | 70.2 | Apache-2.0 |
 | [Engram · Agentscreator](https://github.com/Agentscreator/engram-memory) · ★Referencia de los informes · Archivado/histórico | Proyecto archivado sobre memoria compartida multiagente, conflictos y coherencia. | 82 | 0 | 2026-05-23 | 18.4 | Apache-2.0 |
 | [EverMemOS_bz](https://github.com/beizhangnina/EverMemOS_bz) · Archivado/histórico | Fork de EverMemOS que conserva la implementación anterior centrada en extracción conversacional, memoria estructurada y recuperación multiestrategia. | 1 | 0 | 2025-11-28 | 2.8 | Apache-2.0 |
 

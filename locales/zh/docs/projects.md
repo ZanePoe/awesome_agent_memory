@@ -9,7 +9,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：部署、模型组合和评测协议会显著影响效果与成本。
-- 维护状态：近90天有提交；30 天提交 411 次，90 天提交 1685 次。
+- 维护状态：近90天有提交；30 天提交 392 次，90 天提交 1671 次。
 - 许可：[MIT](https://api.github.com/repos/vectorize-io/hindsight/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/vectorize-io/hindsight/blob/7cec128b8fdb0a696366d888e63be71fe1d52338/README.md#L3)。
 
@@ -19,7 +19,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：服务端虚拟路径不是普通本地文件；摘要、提取和索引新鲜度仍需验证。
-- 维护状态：近90天有提交；30 天提交 621 次，90 天提交 1484 次。
+- 维护状态：近90天有提交；30 天提交 599 次，90 天提交 1472 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/volcengine/OpenViking/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/volcengine/OpenViking/blob/82ec6d10bcf9e4dfcf8c2c39881d5c71a43df6fb/README.md#L3)。
 
@@ -29,7 +29,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：与其他同名 agentmemory 项目无关，部署入口需区分。
-- 维护状态：近90天有提交；30 天提交 116 次，90 天提交 236 次。
+- 维护状态：近90天有提交；30 天提交 188 次，90 天提交 309 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/rohitg00/agentmemory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/rohitg00/agentmemory/blob/57bc38489ee6f370fdc04da56e26e62ba90cbccf/README.md#L2)。
 
@@ -39,7 +39,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：开源服务与托管 reader 等外部能力的数据路径需要逐项核验。
-- 维护状态：近90天有提交；30 天提交 26 次，90 天提交 130 次。
+- 维护状态：近90天有提交；30 天提交 26 次，90 天提交 131 次。
 - 许可：[MIT](https://api.github.com/repos/supermemoryai/supermemory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/supermemoryai/supermemory/blob/8af3b9108f1a4dce45b10cfa4f8f0af027b4197b/README.md#L5)。
 
@@ -49,7 +49,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：推断可能扩大明确事实；删除原始会话不自动保证全部派生结论清除。
-- 维护状态：近90天有提交；30 天提交 125 次，90 天提交 317 次。
+- 维护状态：近90天有提交；30 天提交 112 次，90 天提交 317 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/plastic-labs/honcho/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/plastic-labs/honcho/blob/ca81eed3ddca57d7407854c5f447195779dcabf2/README.md#L3)。
 
@@ -69,7 +69,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：Hy Memory 引擎与 MemHub 产品层分工不同；模型和数据路径需按组件核验。
-- 维护状态：近90天有提交；30 天提交 383 次，90 天提交 604 次。
+- 维护状态：近90天有提交；30 天提交 382 次，90 天提交 604 次。
 - 许可：[Apache-2.0](https://github.com/Tencent-Hunyuan/Hy-Memory/blob/8f30a9c05db2ec8a7836a89928399bd2815e3b57/LICENSE)；开放许可证已核验。根目录 LICENSE 明确无额外 Apache-2.0 限制；公开参数和权重范围以 LICENSE 原文为准
 - 功能核验：2026-11-12；[来源1](https://github.com/Tencent-Hunyuan/Hy-Memory/blob/8f30a9c05db2ec8a7836a89928399bd2815e3b57/README.md#L5)。
 
@@ -79,19 +79,9 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：默认分支可能是开发分支；协议代理与数据库部署边界需固定版本验证。
-- 维护状态：近90天有提交；30 天提交 9 次，90 天提交 60 次。
+- 维护状态：近90天有提交；30 天提交 9 次，90 天提交 59 次。
 - 许可：[MIT](https://github.com/TencentCloud/TencentDB-Agent-Memory/blob/42d4cde50c5a83182fced8c584f9ddb32a620615/LICENSE)；开放许可证已核验。根目录 LICENSE 人工核验
 - 功能核验：2026-11-12；[来源1](https://github.com/TencentCloud/TencentDB-Agent-Memory/blob/42d4cde50c5a83182fced8c584f9ddb32a620615/README.md#L4)。
-
-## [MemOS](https://github.com/MemTensor/MemOS)
-
-面向 Agent 的记忆操作系统，覆盖多类记忆、混合检索与技能演化。
-
-- 分类：记忆引擎与服务；核心候选。
-- 适用边界：主服务、云产品和本地插件采用不同存储与部署路径。
-- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 103 次。
-- 许可：[Apache-2.0](https://api.github.com/repos/MemTensor/MemOS/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
-- 功能核验：2026-11-12；[来源1](https://github.com/MemTensor/MemOS/blob/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md#L3)。
 
 ## [Remnic](https://github.com/joshuaswarren/remnic)
 
@@ -99,9 +89,19 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：新项目；当前文档能力与真实基准结果需分开看。
-- 维护状态：近90天有提交；30 天提交 502 次，90 天提交 740 次。
+- 维护状态：近90天有提交；30 天提交 494 次，90 天提交 742 次。
 - 许可：[MIT](https://api.github.com/repos/joshuaswarren/remnic/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/joshuaswarren/remnic/blob/a33e17fb8a349d17a3119bbef2ab546d39d6e143/README.md#L1)。
+
+## [MemOS](https://github.com/MemTensor/MemOS)
+
+面向 Agent 的记忆操作系统，覆盖多类记忆、混合检索与技能演化。
+
+- 分类：记忆引擎与服务；核心候选。
+- 适用边界：主服务、云产品和本地插件采用不同存储与部署路径。
+- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 100 次。
+- 许可：[Apache-2.0](https://api.github.com/repos/MemTensor/MemOS/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
+- 功能核验：2026-11-12；[来源1](https://github.com/MemTensor/MemOS/blob/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md#L3)。
 
 ## [MemMachine](https://github.com/MemMachine/MemMachine)
 
@@ -119,7 +119,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：本地记忆引擎与宿主 LLM、Agency Preview 和 AML 测试 demo 是不同组件；帖子中的榜单结果依赖特定模型与版本，非通用效果保证。
-- 维护状态：近90天有提交；30 天提交 24 次，90 天提交 121 次。
+- 维护状态：近90天有提交；30 天提交 24 次，90 天提交 108 次。
 - 许可：[Apache-2.0](https://github.com/mnemon-dev/mnemon/blob/ccc8ace2d21aa4667535c58910fe953f3bbe764a/LICENSE)；开放许可证已核验。根目录 LICENSE 为 Apache-2.0；第三方模型、服务及数据许可另计。
 - 功能核验：2026-11-20；[来源1](https://github.com/mnemon-dev/mnemon/blob/ccc8ace2d21aa4667535c58910fe953f3bbe764a/README.md#L32)。
 
@@ -129,7 +129,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：默认分支与 mem2.0 演进路线可能不同，采用时应固定版本。
-- 维护状态：近90天有提交；30 天提交 92 次，90 天提交 179 次。
+- 维护状态：近90天有提交；30 天提交 93 次，90 天提交 176 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/openJiuwen-ai/agent-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/openJiuwen-ai/agent-memory/blob/2a77650c16f8fe073d8713bc91fc703a7233359d/README.md#L1)。
 
@@ -139,7 +139,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：原名 Cavira OpenMemory；不要与 Mem0 的 OpenMemory 混淆。
-- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 19 次。
+- 维护状态：近90天有提交；30 天提交 6 次，90 天提交 18 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/CaviraOSS/LongMemory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/CaviraOSS/LongMemory/blob/aec98ced33a7586a2fcd198a04bc38b5590750c4/README.md#L12)。
 
@@ -169,7 +169,7 @@
 
 - 分类：记忆引擎与服务；核心候选。
 - 适用边界：README 标记 Alpha；功能描述不等于生产成熟度。
-- 维护状态：近90天有提交；30 天提交 30 次，90 天提交 261 次。
+- 维护状态：近90天有提交；30 天提交 24 次，90 天提交 261 次。
 - 许可：[Apache-2.0](https://github.com/agent-memory-lab/agent-memory/blob/852ff6a47553dda487d716ec329dcf7494bf62a0/LICENSE)；开放许可证已核验。根目录 LICENSE 人工核验
 - 功能核验：2026-11-12；[来源1](https://github.com/agent-memory-lab/agent-memory/blob/852ff6a47553dda487d716ec329dcf7494bf62a0/README.md#L1)。
 
@@ -183,16 +183,6 @@
 - 许可：[Apache-2.0](https://api.github.com/repos/mem9-ai/mem9/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/mem9-ai/mem9/blob/395bf487f385bb463c8c99c7f65d966da70caa0f/README.md#L2)。
 
-## [Engram · TAIPANBOX](https://github.com/TAIPANBOX/engram)
-
-以 SQLite 承载情景、语义、程序记忆、双时态事实、衰减与 MCP。
-
-- 分类：记忆引擎与服务；核心候选。
-- 适用边界：新项目；功能与性能尚需统一实测。
-- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 34 次。
-- 许可：[Apache-2.0](https://api.github.com/repos/TAIPANBOX/engram/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
-- 功能核验：2026-11-12；[来源1](https://github.com/TAIPANBOX/engram/blob/f6a6898de8968e4c004ee005e8a8887239493fa4/README.md#L3)。
-
 ## [Memori](https://github.com/MemoriLabs/Memori)
 
 围绕用户与进程归属，将记忆摄入和回忆接入现有 LLM 调用。
@@ -202,6 +192,16 @@
 - 维护状态：近90天有提交；30 天提交 0 次，90 天提交 2 次。
 - 许可：[Apache-2.0](https://github.com/MemoriLabs/Memori/blob/574b1ea3e876f100ef82c37817d603eb7e258e59/LICENSE)；开放许可证已核验。根目录 LICENSE 人工核验
 - 功能核验：2026-11-12；[来源1](https://github.com/MemoriLabs/Memori/blob/574b1ea3e876f100ef82c37817d603eb7e258e59/README.md#L1)。
+
+## [Engram · TAIPANBOX](https://github.com/TAIPANBOX/engram)
+
+以 SQLite 承载情景、语义、程序记忆、双时态事实、衰减与 MCP。
+
+- 分类：记忆引擎与服务；核心候选。
+- 适用边界：新项目；功能与性能尚需统一实测。
+- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 34 次。
+- 许可：[Apache-2.0](https://api.github.com/repos/TAIPANBOX/engram/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
+- 功能核验：2026-11-12；[来源1](https://github.com/TAIPANBOX/engram/blob/f6a6898de8968e4c004ee005e8a8887239493fa4/README.md#L3)。
 
 ## [Agent MemoryForge](https://github.com/hellangleZ/Agent-MemoryForge)
 
@@ -279,7 +279,7 @@ TypeScript 嵌入式记忆库，包含工作、会话、长期记忆与知识库
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：与其他 Engram 同名项目无关；跨宿主安装配置需单独验证。
-- 维护状态：近90天有提交；30 天提交 185 次，90 天提交 820 次。
+- 维护状态：近90天有提交；30 天提交 185 次，90 天提交 817 次。
 - 许可：[MIT](https://api.github.com/repos/Gentleman-Programming/engram/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/Gentleman-Programming/engram/blob/a5d4fa7be7f7e41054f5578ce3d21b7da616bb1d/README.md#L10)。
 
@@ -289,7 +289,7 @@ TypeScript 嵌入式记忆库，包含工作、会话、长期记忆与知识库
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：更接近知识记忆与 MCP 工作区，不自动承担事实纠错生命周期。
-- 维护状态：近90天有提交；30 天提交 140 次，90 天提交 791 次。
+- 维护状态：近90天有提交；30 天提交 122 次，90 天提交 763 次。
 - 许可：[AGPL-3.0](https://api.github.com/repos/basicmachines-co/basic-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/basicmachines-co/basic-memory/blob/370ae9d8e89630bc27a6e3973341a05102f00b62/README.md#L13)。
 
@@ -299,7 +299,7 @@ SQLite 驱动、默认本地的跨框架记忆层，支持 MCP 和多种 Agent �
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：同名 Mnemosyne 项目很多；远程 embedding、同步和 LLM 选项会改变零云边界。
-- 维护状态：近90天有提交；30 天提交 350 次，90 天提交 922 次。
+- 维护状态：近90天有提交；30 天提交 321 次，90 天提交 922 次。
 - 许可：[MIT](https://api.github.com/repos/mnemosyne-oss/mnemosyne/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/mnemosyne-oss/mnemosyne/blob/2c54c97c07ac35449587931b28c272f3dc177282/README.md#L7)。
 
@@ -309,7 +309,7 @@ SQLite 驱动、默认本地的跨框架记忆层，支持 MCP 和多种 Agent �
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：原 EverMemOS 架构描述已经过时，不能套用旧部署依赖。
-- 维护状态：近90天有提交；30 天提交 67 次，90 天提交 122 次。
+- 维护状态：近90天有提交；30 天提交 66 次，90 天提交 122 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/EverMind-AI/EverOS/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/EverMind-AI/EverOS/blob/9cd1be60e6d9190c0391b2c185beb445600b8b9f/README.md#L3)。
 
@@ -319,7 +319,7 @@ SQLite 驱动、默认本地的跨框架记忆层，支持 MCP 和多种 Agent �
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：跨宿主共享文件时仍需设计隐私、并发和项目作用域。
-- 维护状态：近90天有提交；30 天提交 70 次，90 天提交 381 次。
+- 维护状态：近90天有提交；30 天提交 57 次，90 天提交 381 次。
 - 许可：[MIT](https://api.github.com/repos/tigerless-labs/agent-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/tigerless-labs/agent-memory/blob/2648ba02d3c0364f9787f0e8fb49f69f47d2e3f7/README.md#L17)。
 
@@ -329,7 +329,7 @@ SQLite 驱动、默认本地的跨框架记忆层，支持 MCP 和多种 Agent �
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：仓库保留旧 MemoryScope 形态，采用时应以当前接口为准。
-- 维护状态：近90天有提交；30 天提交 63 次，90 天提交 187 次。
+- 维护状态：近90天有提交；30 天提交 60 次，90 天提交 185 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/agentscope-ai/ReMe/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/agentscope-ai/ReMe/blob/37395034cf06f6c56268f2e738fab2a14779e513/README.md#L2)。
 
@@ -339,7 +339,7 @@ Markdown 真源配合 Milvus 派生索引，支持向量/BM25/RRF 与渐进展�
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：摘要、文件、索引和原始会话可能不同步；与 OpenViking 同名搜索概念无关。
-- 维护状态：近90天有提交；30 天提交 26 次，90 天提交 68 次。
+- 维护状态：近90天有提交；30 天提交 26 次，90 天提交 66 次。
 - 许可：[MIT](https://api.github.com/repos/zilliztech/memsearch/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/zilliztech/memsearch/blob/a81ac682b547f86df25cd70a9477ada543de67ae/README.md#L4)。
 
@@ -349,19 +349,9 @@ Markdown 真源配合 Milvus 派生索引，支持向量/BM25/RRF 与渐进展�
 
 - 分类：文件真源与可审阅记忆；核心候选。
 - 适用边界：新项目；各适配包成熟度和语义能力需分别核验。
-- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 40 次。
+- 维护状态：近90天有提交；30 天提交 10 次，90 天提交 35 次。
 - 许可：[MIT](https://api.github.com/repos/Sibyl-Labs/Sibyl-Memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/Sibyl-Labs/Sibyl-Memory/blob/820e70d54833330b581db50da1560d769293bdaa/README.md#L14)。
-
-## [Agent Memory Vault](https://github.com/mcncarl/agent-memory-vault)
-
-Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计。
-
-- 分类：文件真源与可审阅记忆；核心候选。
-- 适用边界：需要明确哪些记忆适合提交 Git，并处理分支/工作树作用域。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 4 次。
-- 许可：[MIT](https://api.github.com/repos/mcncarl/agent-memory-vault/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
-- 功能核验：2026-11-12；[来源1](https://github.com/mcncarl/agent-memory-vault/blob/194559d9ba19efe43974138601a8edfb1669eba2/README.md#L1)。
 
 ## [Engram · shiblon](https://github.com/shiblon/engram)
 
@@ -372,6 +362,16 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 - 维护状态：近90天有提交；30 天提交 0 次，90 天提交 24 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/shiblon/engram/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/shiblon/engram/blob/c0c7990a2442b9c9d8058e5491b69cc9dcfa0ad6/README.md#L1)。
+
+## [Agent Memory Vault](https://github.com/mcncarl/agent-memory-vault)
+
+Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计。
+
+- 分类：文件真源与可审阅记忆；核心候选。
+- 适用边界：需要明确哪些记忆适合提交 Git，并处理分支/工作树作用域。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 2 次。
+- 许可：[MIT](https://api.github.com/repos/mcncarl/agent-memory-vault/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
+- 功能核验：2026-11-12；[来源1](https://github.com/mcncarl/agent-memory-vault/blob/194559d9ba19efe43974138601a8edfb1669eba2/README.md#L1)。
 
 ## [Engram · B12Labs](https://github.com/B12Labs/engram)
 
@@ -389,7 +389,7 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 
 - 分类：图谱、实体与时序记忆；核心候选。
 - 适用边界：当前部署路径持续演进，不能沿用旧版多数据库断言。
-- 维护状态：近90天有提交；30 天提交 959 次，90 天提交 3067 次。
+- 维护状态：近90天有提交；30 天提交 859 次，90 天提交 3061 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/topoteretes/cognee/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/topoteretes/cognee/blob/8853378eae5366addb064e758e560a456146ae1a/README.md#L2)。
 
@@ -409,7 +409,7 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 
 - 分类：图谱、实体与时序记忆；核心候选。
 - 适用边界：本地单文件形态适合试验，规模与并发能力需实测。
-- 维护状态：近90天有提交；30 天提交 150 次，90 天提交 588 次。
+- 维护状态：近90天有提交；30 天提交 153 次，90 天提交 591 次。
 - 许可：[MIT](https://api.github.com/repos/liliang-cn/cortexdb/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/liliang-cn/cortexdb/blob/d39714c86784edd23d42ce152a0243464ad2b15a/README.md#L1)。
 
@@ -439,7 +439,7 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 
 - 分类：图谱、实体与时序记忆；核心候选。
 - 适用边界：规则推导质量取决于事实摄入和规则设计；属于不同于向量检索的路线。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 28 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 25 次。
 - 许可：[MIT](https://api.github.com/repos/JordyZomer/lemmalog/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/JordyZomer/lemmalog/blob/9cc2cf1bc050ddd67cc1c6b644953377b0b9ef9d/README.md#L3)。
 
@@ -459,7 +459,7 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 
 - 分类：编码 Agent 与 MCP 记忆；核心候选。
 - 适用边界：多宿主支持需逐项核验；捕获范围可能包含敏感工具输出。
-- 维护状态：近90天有提交；30 天提交 1301 次，90 天提交 2574 次。
+- 维护状态：近90天有提交；30 天提交 1269 次，90 天提交 2570 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/thedotmack/claude-mem/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/thedotmack/claude-mem/blob/c4a9f5725f420bf9c6e866cdd3b94bd36498af09/README.md#L3)。
 
@@ -469,7 +469,7 @@ Markdown 优先的 Claude Code/Codex 共享记忆库，带 Git、索引和审计
 
 - 分类：编码 Agent 与 MCP 记忆；核心候选。
 - 适用边界：轻量自托管不等于所有后端行为一致，需固定配置测试。
-- 维护状态：近90天有提交；30 天提交 285 次，90 天提交 724 次。
+- 维护状态：近90天有提交；30 天提交 282 次，90 天提交 727 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/doobidoo/mcp-memory-service/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/doobidoo/mcp-memory-service/blob/8823c8dd3d2937d8600c4d498a3aa8579c160810/README.md#L37)。
 
@@ -479,9 +479,19 @@ DeepSeek Harness 分层记忆插件，组合运行时记忆、项目文档与可
 
 - 分类：编码 Agent 与 MCP 记忆；核心候选。
 - 适用边界：依赖 DSH 宿主；不同 Provider 的服务、数据位置和删除能力不同，技能自演化默认关闭。
-- 维护状态：近90天有提交；30 天提交 446 次，90 天提交 1660 次。
+- 维护状态：近90天有提交；30 天提交 445 次，90 天提交 1627 次。
 - 许可：[MIT](https://github.com/omdsh-dev/dsh-mnemon/blob/5df51a6965e02069fd55bdf76395f1b293801c63/LICENSE)；开放许可证已核验。根目录 LICENSE 为 MIT；第三方 Provider 的许可和服务条款另计，见 THIRD_PARTY_NOTICES.md。
 - 功能核验：2026-11-20；[来源1](https://github.com/omdsh-dev/dsh-mnemon/blob/5df51a6965e02069fd55bdf76395f1b293801c63/README.md#L33)。
+
+## [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory)
+
+Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
+
+- 分类：编码 Agent 与 MCP 记忆；核心候选。
+- 适用边界：默认开发分支可能变化；协议实现与宿主兼容性需固定版本。
+- 维护状态：近90天有提交；30 天提交 14 次，90 天提交 251 次。
+- 许可：[MIT](https://api.github.com/repos/okf-memory/okf-agent-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
+- 功能核验：2026-11-12；[来源1](https://github.com/okf-memory/okf-agent-memory/blob/1a6303d9f3582c6d238ace4d8643337baf06fc60/README.md#L3)。
 
 ## [Memorix](https://github.com/AVIDS2/memorix)
 
@@ -492,16 +502,6 @@ DeepSeek Harness 分层记忆插件，组合运行时记忆、项目文档与可
 - 维护状态：近90天有提交；30 天提交 56 次，90 天提交 178 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/AVIDS2/memorix/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/AVIDS2/memorix/blob/674528015f8f78f98286739b173c993d888c2a43/README.md#L9)。
-
-## [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory)
-
-Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
-
-- 分类：编码 Agent 与 MCP 记忆；核心候选。
-- 适用边界：默认开发分支可能变化；协议实现与宿主兼容性需固定版本。
-- 维护状态：近90天有提交；30 天提交 12 次，90 天提交 247 次。
-- 许可：[MIT](https://api.github.com/repos/okf-memory/okf-agent-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
-- 功能核验：2026-11-12；[来源1](https://github.com/okf-memory/okf-agent-memory/blob/1a6303d9f3582c6d238ace4d8643337baf06fc60/README.md#L3)。
 
 ## [projectmem](https://github.com/riponcm/projectmem)
 
@@ -519,7 +519,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：编码 Agent 与 MCP 记忆；核心候选。
 - 适用边界：本仓库是托管服务客户端/服务器接入层；domain 是账户内 namespace，不是权限边界。
-- 维护状态：近90天有提交；30 天提交 31 次，90 天提交 142 次。
+- 维护状态：近90天有提交；30 天提交 17 次，90 天提交 142 次。
 - 许可：[MIT](https://api.github.com/repos/mnemoverse/mcp-memory-server/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/mnemoverse/mcp-memory-server/blob/9fd95f618280ef926afce78e649241ea32b4e015/README.md#L3)。
 
@@ -559,7 +559,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：经验、技能与程序性记忆；核心候选。
 - 适用边界：当前 MemoryService 与聊天模型职责分离，不能假定服务自行完成提炼。
-- 维护状态：近90天有提交；30 天提交 37 次，90 天提交 65 次。
+- 维护状态：近90天有提交；30 天提交 36 次，90 天提交 61 次。
 - 许可：[Apache-2.0](https://github.com/NevaMind-AI/memU/blob/fd86e38635f6edd8687de94079382d91381b2f5d/LICENSE.txt)；开放许可证已核验。根目录 LICENSE.txt 人工核验
 - 功能核验：2026-11-12；[来源1](https://github.com/NevaMind-AI/memU/blob/fd86e38635f6edd8687de94079382d91381b2f5d/README.md#L1)。
 
@@ -569,7 +569,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：经验、技能与程序性记忆；核心候选。
 - 适用边界：托管产品与本地模式需区分；程序记忆更新要防止错误固化。
-- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 83 次。
+- 维护状态：近90天有提交；30 天提交 2 次，90 天提交 82 次。
 - 许可：[Apache-2.0](https://api.github.com/repos/alibaizhanov/mengram/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/alibaizhanov/mengram/blob/691ab00107ca326a18e53ea078c4c53e6600c956/README.md#L4)。
 
@@ -589,7 +589,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：经验、技能与程序性记忆；核心候选。
 - 适用边界：AGPL 或商业双许可，与其他 MIT/Apache Engram 不同。
-- 维护状态：近90天有提交；30 天提交 7 次，90 天提交 9 次。
+- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 9 次。
 - 许可：[AGPL-3.0-or-later 或商业许可](https://github.com/vincents-ai/engram/blob/8838e5712f57dc48d6037ee02e8c48b0f7176d2b/LICENSE)；复合/拆分许可。双许可；网络服务和修改分发义务按 AGPL 原文或商业协议执行
 - 功能核验：2026-11-12；[来源1](https://github.com/vincents-ai/engram/blob/8838e5712f57dc48d6037ee02e8c48b0f7176d2b/README.md#L1)。
 
@@ -629,7 +629,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：研究实现与评测；受限许可。
 - 适用边界：模型权重、推理代码和传统外置记忆引擎不属于同一层级。
-- 维护状态：近90天有提交；30 天提交 5 次，90 天提交 7 次。
+- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 7 次。
 - 许可：[PolyForm Noncommercial-1.0.0](https://github.com/MemTensor/MemT-1.0/blob/9ce3ec690ce9d0ce264ba9c8fa4e002e22faacd0/LICENSE)；源码可见但非 OSI 开源。非商业源码许可，不是 OSI 开源许可
 - 功能核验：2026-11-12；[来源1](https://github.com/MemTensor/MemT-1.0/blob/9ce3ec690ce9d0ce264ba9c8fa4e002e22faacd0/README.md#L3)。
 
@@ -709,7 +709,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：研究实现与评测；研究/评测。
 - 适用边界：属于研究索引/审计资源，不是记忆运行时。
-- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 6 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 5 次。
 - 许可：[CC-BY-4.0 内容 / MIT 代码](https://github.com/H20Zhang/Agent-Memory-Radar/blob/47379f841c844cf97d2cfe4a6156431c8ee572a3/LICENSE.md)；复合/拆分许可。研究内容和维护代码采用拆分许可
 - 功能核验：2026-11-12；[来源1](https://github.com/H20Zhang/Agent-Memory-Radar/blob/47379f841c844cf97d2cfe4a6156431c8ee572a3/README.md#L1)。
 
@@ -809,7 +809,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：相邻平台、规范与索引；相邻基础设施。
 - 适用边界：作为覆盖基线和发现入口，不参与能力判断。
-- 维护状态：近90天有提交；30 天提交 45 次，90 天提交 92 次。
+- 维护状态：近90天有提交；30 天提交 45 次，90 天提交 93 次。
 - 许可：[CC0-1.0](https://api.github.com/repos/mnemoverse/awesome-agent-memory/license)；开放许可证已核验。GitHub licenseInfo 识别；附属模型、数据、权重和托管服务许可另计
 - 功能核验：2026-11-12；[来源1](https://github.com/mnemoverse/awesome-agent-memory/blob/6ba196dd0e90d3f1f5dcccdc954ba0951edcd0ed/README.md#L1)。
 
@@ -839,7 +839,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：相邻平台、规范与索引；历史参考。
 - 适用边界：父仓库指标不等于 memory 子模块；许可处于 MIT/Apache 过渡且项目结构已演进。
-- 维护状态：归档 / 历史；30 天提交 304 次，90 天提交 1221 次。
+- 维护状态：归档 / 历史；30 天提交 304 次，90 天提交 1219 次。
 - 许可：[Apache-2.0 / MIT 过渡；文档 CC-BY-4.0](https://github.com/modelcontextprotocol/servers/blob/e1dc4b18dbb948921da37f3d4224a628730b43b0/LICENSE)；复合/拆分许可。父仓库处于重许可过渡，具体文件沿用适用许可
 - 功能核验：2026-11-12；[来源1](https://github.com/modelcontextprotocol/servers/blob/e1dc4b18dbb948921da37f3d4224a628730b43b0/README.md#L33)。
 
@@ -849,7 +849,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：历史、归档与受限许可；受限许可。
 - 适用边界：PolyForm Small Business 许可含组织规模/营收限制，不列为常规 OSI 开源候选。
-- 维护状态：近90天有提交；30 天提交 261 次，90 天提交 741 次。
+- 维护状态：近90天有提交；30 天提交 255 次，90 天提交 743 次。
 - 许可：[PolyForm Small Business-1.0.0 / 商业许可](https://github.com/engram-app/Engram/blob/cf80016063f06df9f891ec26f84a41844aeebeed/LICENSE)；源码可见但非 OSI 开源。有组织规模与营收条件，不是常规 OSI 开源许可
 - 功能核验：2026-11-12；[来源1](https://github.com/engram-app/Engram/blob/cf80016063f06df9f891ec26f84a41844aeebeed/README.md#L3)。
 
@@ -859,7 +859,7 @@ Git-native 编码 Agent 记忆，提供嵌入式 MCP 与渐进式读取。
 
 - 分类：历史、归档与受限许可；受限许可。
 - 适用边界：BSL 1.1 在限制期内不是 OSI 开源，并限制竞争性托管/嵌入用途。
-- 维护状态：近90天有提交；30 天提交 4 次，90 天提交 119 次。
+- 维护状态：近90天有提交；30 天提交 0 次，90 天提交 119 次。
 - 许可：[BSL-1.1](https://github.com/kolegadev/Katra-Agentic-Memory/blob/62cba09a81e4e083b38e68eaca572f2d8acee940/LICENSE)；源码可见但非 OSI 开源。限制竞争性第三方托管/嵌入；转换日期与参数以 LICENSE 为准
 - 功能核验：2026-11-12；[来源1](https://github.com/kolegadev/Katra-Agentic-Memory/blob/62cba09a81e4e083b38e68eaca572f2d8acee940/README.md#L1)。
 
